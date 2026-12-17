@@ -556,7 +556,7 @@
   }
 
   // ---------- First sign-in agreement (live: stored in Supabase with date and terms version) ----------
-  const TERMS_VERSION = 'draft-2026-11-30';
+  const TERMS_VERSION = '2026-12-17';
   function screenWelcome() {
     return `<section class="screen no-tabs">
       <div class="logo"><span role="img" aria-label="mylife.coach"></span></div>
@@ -582,27 +582,15 @@
       ${back}
       <div class="title-block"><h1>Terms of use</h1><div class="script">From Racing Mind to Deep Sleep.</div></div>
       <div class="prose">
-        <p class="muted small">DRAFT for Velka's review, 30 November 2026. Please have it checked (for example by a lawyer or your professional association) before launch.</p>
-        ${sec('1. Who we are', ['These terms apply to the guided hypnosis audios <b>From Racing Mind to Deep Sleep</b>, the listening app at mylife.coach/app and the bonus audio. They are offered by MyLife.Coach, Velka Olgers, registered in the Netherlands (KvK 89343131). You can reach me at <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a>.'])}
-        ${sec('2. What you get', ['Personal access to the three guided sessions, the bonus audio, the 21-night tracker and the other features of the app, and a downloadable copy of the audios.', 'You have access for as long as I offer the app. If I ever stop offering it, I\'ll let you know at least three months in advance, so you can download your audios and keep listening.'])}
-        ${sec('3. Who it\'s for', ['The sessions are for adults (18+), for your own personal use. Please don\'t use them with clients, groups or other people.'])}
-        ${sec('4. Listening safely', [[
+        ${sec('Your terms', ['These are the terms for <b>From Racing Mind to Deep Sleep</b>, this listening app and the bonus audio, offered by MyLife.Coach, Velka Olgers (KvK 89343131). The full <a href="https://mylife.coach/terms" target="_blank" rel="noopener">Terms &amp; Cancellation Policy</a> and <a href="https://mylife.coach/privacy" target="_blank" rel="noopener">Privacy Policy</a> are on my website, including your 30-day money-back guarantee and your 14-day right of withdrawal. Questions? Email <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a>.'])}
+        ${sec('Listening safely', [[
           '<b>Never listen while driving</b>, operating machinery, or doing anything that needs your full attention. Only listen when it\'s safe to relax and fall asleep.',
           'Please don\'t use the sessions without your doctor\'s advice if you have epilepsy or seizures, a psychotic condition, a severe mental health condition, or if you\'re in treatment for trauma.',
           'If you\'re pregnant, have a heart condition or another medical concern, check with your doctor first.',
           'Don\'t listen after alcohol or substances. If you feel uncomfortable at any moment, open your eyes and stop the recording.'
         ]])}
-        ${sec('5. Not medical treatment', ['The sessions support relaxation and healthy sleep habits. They are not medical, psychiatric or psychological treatment, I don\'t diagnose or treat any condition, and they don\'t replace care from your doctor or another healthcare professional. If sleeplessness continues, please speak with your doctor.', 'Every person is different, so I can\'t guarantee a particular result. You remain responsible for your own decisions and wellbeing.'])}
-        ${sec('6. Your account', ['You sign in with a link sent to the email address you used at purchase. Your access is personal: please don\'t share your sign-in or forward the links. If access is clearly being shared, I may pause it after letting you know.'])}
-        ${sec('7. Using the audios', ['The audios, scripts, texts and designs belong to Velka Olgers / MyLife.Coach. You may listen to them and keep a downloaded copy for your own use. You may not copy, share, upload, sell or publish them, or use them in your own work with others.'])}
-        ${sec('8. Your right of withdrawal', ['This is digital content. At checkout you ask for access to start straight away and confirm that you then give up the 14-day right of withdrawal (Article 6:230p of the Dutch Civil Code). Your legal rights if something doesn\'t work as described stay the same: please contact me and I\'ll put it right, or refund you where the law requires.'])}
-        ${sec('9. Your personal session code', ['As a buyer you receive a personal code for €20 off a one-to-one hypnotherapy session. It is valid for 30 days, can be used once, only by you, and can\'t be exchanged for money. The <a href="https://mylife.coach/terms.html">Terms & Cancellation Policy</a> applies to sessions.'])}
-        ${sec('10. Your information', ['To run the app I store your email address and listening progress, and, only if you choose to, your morning sleep notes and your review. I use Supabase (sign-in and progress) and Cloudflare (audio storage) for this. Your sleep notes are only for you; you can switch them off and delete them in More. Reviews are only quoted with your permission. Read more in the <a href="https://mylife.coach/privacy.html">Privacy Policy</a>.'])}
-        ${sec('11. Availability', ['I do my best to keep the app running smoothly, but I can\'t promise it will always be available without interruption. Sessions saved on your phone keep playing without internet.'])}
-        ${sec('12. Liability', ['As far as the law allows, my liability is limited to the price you paid, and I\'m not liable for indirect damage. This doesn\'t limit liability for intent or gross negligence, or anything else the law doesn\'t allow me to limit.'])}
-        ${sec('13. Changes', ['I may update these terms from time to time. If a change matters to you, I\'ll let you know in the app or by email before it applies.'])}
-        ${sec('14. Law', ['Dutch law applies. If you live in another country, you keep the protection its consumer law gives you. If something isn\'t right, please contact me first; I\'d always rather solve it together.'])}
-        <p class="muted small">Last updated: draft, 30 November 2026.</p>
+        ${sec('Not medical treatment', ['The sessions support relaxation and healthy sleep habits. They are not medical, psychiatric or psychological treatment, I don\'t diagnose or treat any condition, and they don\'t replace care from your doctor or another healthcare professional. If sleeplessness continues, please speak with your doctor.', 'Every person is different, so I can\'t guarantee a particular result. You remain responsible for your own decisions and wellbeing.'])}
+        <p class="muted small">Last updated: 17 December 2026.</p>
       </div>
     </section>`;
   }
