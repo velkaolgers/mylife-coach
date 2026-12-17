@@ -9,7 +9,7 @@
   const PROGRAMMES = {
     'deep-rest': {
       id: 'deep-rest',
-      title: 'From Racing Mind to Deep Rest',
+      title: 'From Racing Mind to Deep Sleep',
       nights: 21,
       sessions: {
         'mental-reset': {
@@ -294,7 +294,7 @@
       <div class="logo"><span role="img" aria-label="mylife.coach"></span></div>
       <div class="spacer"></div>
       <div class="title-block">
-        <div class="eyebrow">From Racing Mind to Deep Rest</div>
+        <div class="eyebrow">From Racing Mind to Deep Sleep</div>
         <h1>Welcome</h1>
         <div class="script">your evenings, a little quieter.</div>
       </div>
@@ -580,10 +580,10 @@
     const sec = (h, ps) => `<h2>${h}</h2>${ps.map(p => Array.isArray(p) ? `<ul>${p.map(li => `<li>${li}</li>`).join('')}</ul>` : `<p>${p}</p>`).join('')}`;
     return `<section class="screen alt${S.agreed ? '' : ' no-tabs'}">
       ${back}
-      <div class="title-block"><h1>Terms of use</h1><div class="script">From Racing Mind to Deep Rest.</div></div>
+      <div class="title-block"><h1>Terms of use</h1><div class="script">From Racing Mind to Deep Sleep.</div></div>
       <div class="prose">
         <p class="muted small">DRAFT for Velka's review, 30 November 2026. Please have it checked (for example by a lawyer or your professional association) before launch.</p>
-        ${sec('1. Who we are', ['These terms apply to the guided hypnosis audios <b>From Racing Mind to Deep Rest</b>, the listening app at mylife.coach/app and the bonus audio. They are offered by MyLife.Coach, Velka Olgers, registered in the Netherlands (KvK 89343131). You can reach me at <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a>.'])}
+        ${sec('1. Who we are', ['These terms apply to the guided hypnosis audios <b>From Racing Mind to Deep Sleep</b>, the listening app at mylife.coach/app and the bonus audio. They are offered by MyLife.Coach, Velka Olgers, registered in the Netherlands (KvK 89343131). You can reach me at <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a>.'])}
         ${sec('2. What you get', ['Personal access to the three guided sessions, the bonus audio, the 21-night tracker and the other features of the app, and a downloadable copy of the audios.', 'You have access for as long as I offer the app. If I ever stop offering it, I\'ll let you know at least three months in advance, so you can download your audios and keep listening.'])}
         ${sec('3. Who it\'s for', ['The sessions are for adults (18+), for your own personal use. Please don\'t use them with clients, groups or other people.'])}
         ${sec('4. Listening safely', [[
@@ -613,7 +613,7 @@
       ${back}
       <div class="title-block"><h1>Start Here</h1><div class="script">how to listen.</div></div>
       <div class="prose">
-        <p>Thank you for choosing <b>From Racing Mind to Deep Rest</b>. These three guided hypnosis sessions are made for the end of your day, for the moment you turn off the light and your mind would still like to keep talking. Each one gently leads you towards sleep, so you can simply press play, lie back and let the voice do the work.</p>
+        <p>Thank you for choosing <b>From Racing Mind to Deep Sleep</b>. These three guided hypnosis sessions are made for the end of your day, for the moment you turn off the light and your mind would still like to keep talking. Each one gently leads you towards sleep, so you can simply press play, lie back and let the voice do the work.</p>
         <h2>The three sessions</h2>
         <ul>
           <li><b>Mental Reset</b>: for evenings when the day keeps replaying. It helps you let go of what you're still carrying from it, and gives you a calm signal (your right hand resting over your heart).</li>
@@ -958,10 +958,10 @@
       'DTSTART:' + local(start),
       'DURATION:PT30M',
       'RRULE:FREQ=DAILY;COUNT=' + count,
-      'SUMMARY:Deep Rest: time for tonight\'s session',
+      'SUMMARY:Deep Sleep: time for tonight\'s session',
       'DESCRIPTION:Lights low\\, phone on Do Not Disturb\\, press play. ' + appUrl,
       'URL:' + appUrl,
-      'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Time for tonight\'s Deep Rest session', 'TRIGGER:PT0M', 'END:VALARM',
+      'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Time for tonight\'s Deep Sleep session', 'TRIGGER:PT0M', 'END:VALARM',
       'END:VEVENT', 'END:VCALENDAR'
     ].join('\r\n');
     const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });

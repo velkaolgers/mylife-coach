@@ -1,7 +1,7 @@
 {
-  "name": "Deep Rest · mylife.coach",
-  "short_name": "Deep Rest",
-  "description": "From Racing Mind to Deep Rest: your 21-night listening app.",
+  "name": "Deep Sleep · mylife.coach",
+  "short_name": "Deep Sleep",
+  "description": "From Racing Mind to Deep Sleep: your 21-night listening app.",
   "start_url": "./#/tonight",
   "scope": "./",
   "display": "standalone",
