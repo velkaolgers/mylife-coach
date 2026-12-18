@@ -284,7 +284,7 @@
           </label>
           <button class="button" type="submit">Sign in</button>
           <div class="muted small">Or tap the link in the email, on this phone. The code and link work once and expire after an hour.</div>
-        </form>` : `<p class="muted">Tap the link in the email to open your sessions. It works once and expires after an hour.</p>
+        </form>` : `<p class="muted">Tap the link in the email to open your guided hypnosis. It works once and expires after an hour.</p>
         <button class="button" data-act="proto-signin">Open the app (prototype only)</button>`}
         <button class="button ghost" data-go="#/login">Use a different email</button>
         <div class="spacer"></div>
@@ -320,10 +320,10 @@
         <h1>That's okay</h1>
         <div class="script">let's ease you back to sleep.</div>
       </div>
-      <p class="muted" style="margin:0">Keep the lights off and the volume soft. A short session to help you drift off again.</p>
+      <p class="muted" style="margin:0">Keep the lights off and the volume soft. A short guided hypnosis to help you drift off again.</p>
       <div class="spacer"></div>
       <a class="button" href="#/play/bonus-3am">Back to sleep</a>
-      <button class="button ghost" data-act="show-evening">Show tonight's sessions</button>
+      <button class="button ghost" data-act="show-evening">Show tonight's guided hypnosis</button>
     </section>`;
   }
 
@@ -422,7 +422,7 @@
         <div class="stat"><div class="mid">${fav ? esc(fav) : '—'}</div><div class="lbl">${fav ? 'your favourite so far' : 'your favourite will show here'}</div></div>
       </div>
       <div class="card">${weeks}</div>
-      <p class="muted" style="margin:0;font-size:13px;text-align:center">Your 21 nights, quietly counted. Your sessions wait for you on <a href="#/tonight">Tonight</a>.</p>
+      <p class="muted" style="margin:0;font-size:13px;text-align:center">Your 21 nights, quietly counted. Your guided hypnosis recordings wait for you on <a href="#/tonight">Tonight</a>.</p>
       ${trendCard()}
       ${complete()
         ? '<button class="button" data-act="new-round">Start a new round</button>'
@@ -437,7 +437,7 @@
       <div class="title-block"><h1>More</h1></div>
       <div class="rows">
         ${isAvailable('bonus-3am') ? `<a href="#/play/bonus-3am"><span>Your bonus: Back to sleep at 3 a.m.<br><span class="hint">For waking in the night</span></span>${chev}</a>` : ''}
-        <a href="#/offline"><span>Listen offline<br><span class="hint">Keep the sessions on this phone, or download them</span></span>${chev}</a>
+        <a href="#/offline"><span>Listen offline<br><span class="hint">Keep your guided hypnosis on this phone, or download it</span></span>${chev}</a>
         <a href="#/reminder"><span>Nightly reminder<br><span class="hint">${r ? 'Set for ' + esc(r.time) : 'Not set yet'}</span></span>${chev}</a>
         <a href="#/start-here"><span>Start Here<br><span class="hint">How to listen, and listening safely</span></span>${chev}</a>
         <a href="mailto:velkaolgers@gmail.com?subject=Something%20not%20working%20in%20the%20Deep%20Rest%20app"><span>Something not working?<br><span class="hint">Write to me at velkaolgers@gmail.com, and I'll help you</span></span>${chev}</a>
@@ -565,7 +565,7 @@
         <h1>Welcome</h1>
         <div class="script">three short promises, then rest.</div>
       </div>
-      <p class="muted" style="margin:0">These sessions guide you into deep relaxation and sleep, so a few things matter for your safety.</p>
+      <p class="muted" style="margin:0">These hypnosis recordings guide you into deep relaxation and sleep, so a few things matter for your safety.</p>
       <form class="card" data-form="agree">
         <label class="check"><input type="checkbox" name="age" required> <span>I'm 18 or older.</span></label>
         <label class="check"><input type="checkbox" name="safe" required> <span>I've read <a href="#/safety">listening safely</a>, and I'll only listen when it's safe to fall asleep, never while driving or operating machinery.</span></label>
@@ -585,11 +585,11 @@
         ${sec('Your terms', ['These are the terms for <b>From Racing Mind to Deep Sleep</b>, this listening app and the bonus audio, offered by MyLife.Coach, Velka Olgers (KvK 89343131). The full <a href="https://mylife.coach/terms" target="_blank" rel="noopener">Terms &amp; Cancellation Policy</a> and <a href="https://mylife.coach/privacy" target="_blank" rel="noopener">Privacy Policy</a> are on my website, including your 30-day money-back guarantee and your 14-day right of withdrawal. Questions? Email <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a>.'])}
         ${sec('Listening safely', [[
           '<b>Never listen while driving</b>, operating machinery, or doing anything that needs your full attention. Only listen when it\'s safe to relax and fall asleep.',
-          'Please don\'t use the sessions without your doctor\'s advice if you have epilepsy or seizures, a psychotic condition, a severe mental health condition, or if you\'re in treatment for trauma.',
+          'Please don\'t use the hypnosis recordings without your doctor\'s advice if you have epilepsy or seizures, a psychotic condition, a severe mental health condition, or if you\'re in treatment for trauma.',
           'If you\'re pregnant, have a heart condition or another medical concern, check with your doctor first.',
           'Don\'t listen after alcohol or substances. If you feel uncomfortable at any moment, open your eyes and stop the recording.'
         ]])}
-        ${sec('Not medical treatment', ['The sessions support relaxation and healthy sleep habits. They are not medical, psychiatric or psychological treatment, I don\'t diagnose or treat any condition, and they don\'t replace care from your doctor or another healthcare professional. If sleeplessness continues, please speak with your doctor.', 'Every person is different, so I can\'t guarantee a particular result. You remain responsible for your own decisions and wellbeing.'])}
+        ${sec('Not medical treatment', ['The guided hypnosis recordings support relaxation and healthy sleep habits. They are not medical, psychiatric or psychological treatment, I don\'t diagnose or treat any condition, and they don\'t replace care from your doctor or another healthcare professional. If sleeplessness continues, please speak with your doctor.', 'Every person is different, so I can\'t guarantee a particular result. You remain responsible for your own decisions and wellbeing.'])}
         <p class="muted small">Last updated: 17 December 2026.</p>
       </div>
     </section>`;
@@ -601,21 +601,21 @@
       ${back}
       <div class="title-block"><h1>Start Here</h1><div class="script">how to listen.</div></div>
       <div class="prose">
-        <p>Thank you for choosing <b>From Racing Mind to Deep Sleep</b>. These three guided hypnosis sessions are made for the end of your day, for the moment you turn off the light and your mind would still like to keep talking. Each one gently leads you towards sleep, so you can simply press play, lie back and let the voice do the work.</p>
-        <h2>The three sessions</h2>
+        <p>Thank you for choosing <b>From Racing Mind to Deep Sleep</b>. These three guided hypnosis recordings are made for the end of your day, for the moment you turn off the light and your mind would still like to keep talking. Each one gently leads you towards sleep, so you can simply press play, lie back and let the voice do the work.</p>
+        <h2>The three guided hypnosis recordings</h2>
         <ul>
           <li><b>Mental Reset</b>: for evenings when the day keeps replaying. It helps you let go of what you're still carrying from it, and gives you a calm signal (your right hand resting over your heart).</li>
           <li><b>Natural Sleep Reset</b>: for evenings when your thoughts keep jumping ahead. It reminds your body how to drift into sleep naturally.</li>
-          <li><b>Deep Rest</b>: for evenings when your body still feels switched on. A slower session that eases you into deep rest, with the signal words <i>deep rest</i>.</li>
+          <li><b>Deep Rest</b>: for evenings when your body still feels switched on. A slower guided hypnosis that eases you into deep rest, with the signal words <i>deep rest</i>.</li>
         </ul>
         <h2>Where to begin</h2>
-        <p>For your first week, try each session on a different evening, starting with <b>Mental Reset</b>. Notice which one feels most like <i>yours</i>. Then listen to it <b>every night for about three weeks (21 nights)</b>. You're always free to switch on an evening that asks for something different.</p>
+        <p>For your first week, try each guided hypnosis on a different evening, starting with <b>Mental Reset</b>. Notice which one feels most like <i>yours</i>. Then listen to it <b>every night for about three weeks (21 nights)</b>. You're always free to switch on an evening that asks for something different.</p>
         <h2>Getting the most from your listening</h2>
         <ul>
           <li><b>Listen in bed</b>, when you're ready to sleep, with the lights low.</li>
           <li><b>Voice only, calm music or soft tones</b>: choose what feels best. With music or tones, the sound continues softly after the voice and slowly fades out.</li>
           <li><b>Headphones or speaker</b>, whichever is more comfortable. Keep the volume soft.</li>
-          <li><b>Set your phone to Do Not Disturb or airplane mode.</b> Keep the sessions on your phone first (More → Listen offline) and they play without internet, at home or on a plane.</li>
+          <li><b>Set your phone to Do Not Disturb or airplane mode.</b> Keep the guided hypnosis recordings on your phone first (More → Listen offline) and they play without internet, at home or on a plane.</li>
           <li><b>Falling asleep before the end is perfectly fine.</b> The night is ticked for you once you're two-thirds in.</li>
           <li><b>There's nothing to do right.</b> A wandering mind is part of the process.</li>
           <li><b>Use your signal at night.</b> If you wake in the night, the hand over your heart or the words <i>deep rest</i> can help you settle again.</li>
@@ -623,11 +623,11 @@
         <h2 id="safety">Please read: listening safely</h2>
         <ul>
           <li><b>Never listen while driving</b>, operating machinery, or doing anything that needs your full attention.</li>
-          <li>Please don't use these sessions without your doctor's advice if you have epilepsy or seizures, a psychotic condition, a severe mental health condition, or are in treatment for trauma.</li>
+          <li>Please don't use these hypnosis recordings without your doctor's advice if you have epilepsy or seizures, a psychotic condition, a severe mental health condition, or are in treatment for trauma.</li>
           <li>If you're pregnant, have a heart condition or any other medical concern, check with your doctor first.</li>
           <li>These audios support relaxation and healthy sleep habits. They are <b>not medical or psychological treatment</b>. If sleeplessness continues, please speak with your doctor.</li>
           <li>Avoid listening after alcohol or substances. If you feel uncomfortable, open your eyes and stop the recording. You are always in control.</li>
-          <li>These sessions are for adults (18+).</li>
+          <li>These guided hypnosis recordings are for adults (18+).</li>
         </ul>
         <h2>A question?</h2>
         <p>Simply write to me at <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a>. I'd love to hear how your evenings change.</p>
@@ -674,18 +674,18 @@
       <a class="back" href="#/more">← More</a>
       <div class="title-block"><h1>Listen offline</h1><div class="script">at home, or on a plane.</div></div>
       <div class="card">
-        <h2>Keep the sessions on this phone</h2>
+        <h2>Keep your guided hypnosis on this phone</h2>
         <div style="font-size:13px" class="muted">Once they're saved, the app plays them without internet, so you can switch to airplane mode. Your nights are still ticked, and the app catches up when you're back online.</div>
         <div class="sound light-seg" role="radiogroup" aria-label="Which version to keep">
           <div class="seg">${Object.entries(SOUNDS).map(([k, v]) => `<button type="button" role="radio" data-sound-pick="${k}" aria-checked="${S.sound === k}">${v.label}</button>`).join('')}</div>
         </div>
         <div data-offline-status class="small muted">Checking…</div>
-        <button class="button" data-act="save-offline">Keep all sessions on this phone</button>
+        <button class="button" data-act="save-offline">Keep all recordings on this phone</button>
       </div>
       <h2>Download the files</h2>
       <p class="muted" style="margin:0;font-size:13px">A backup copy for your computer or another player. Downloaded files don't tick nights in the app.</p>
       <div class="rows">${items}</div>
-      ${LIVE ? '' : '<div class="proto-note">Prototype: every session is the same sample. Offline saving only works on the live https site or at localhost.</div>'}
+      ${LIVE ? '' : '<div class="proto-note">Prototype: every recording is the same sample. Offline saving only works on the live https site or at localhost.</div>'}
     </section>`;
   }
   async function paintOffline() {
@@ -700,7 +700,7 @@
     const want = (await sessionUrls(S.sound)).map(u => new URL(u, location.href).pathname.split('/').pop());
     const n = want.filter(f => have.has(f)).length;
     el.textContent = n === want.length ? 'Saved on this phone. Ready for airplane mode.' : `${SOUNDS[S.sound].label}: not saved on this phone yet.`;
-    btn.textContent = n === want.length ? 'Saved' : 'Keep all sessions on this phone';
+    btn.textContent = n === want.length ? 'Saved' : 'Keep all recordings on this phone';
     btn.disabled = n === want.length;
   }
 
@@ -946,10 +946,10 @@
       'DTSTART:' + local(start),
       'DURATION:PT30M',
       'RRULE:FREQ=DAILY;COUNT=' + count,
-      'SUMMARY:Deep Sleep: time for tonight\'s session',
+      'SUMMARY:Deep Sleep: time for tonight\'s guided hypnosis',
       'DESCRIPTION:Lights low\\, phone on Do Not Disturb\\, press play. ' + appUrl,
       'URL:' + appUrl,
-      'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Time for tonight\'s Deep Sleep session', 'TRIGGER:PT0M', 'END:VALARM',
+      'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Time for tonight\'s Deep Sleep guided hypnosis', 'TRIGGER:PT0M', 'END:VALARM',
       'END:VEVENT', 'END:VCALENDAR'
     ].join('\r\n');
     const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
@@ -968,7 +968,7 @@
   function screenNoPurchase() {
     return `<section class="screen no-tabs">
       <div class="logo"><span role="img" aria-label="mylife.coach"></span></div><div class="spacer"></div>
-      <div class="title-block"><h1>We couldn't find your sessions</h1><div class="script">let's sort it out.</div></div>
+      <div class="title-block"><h1>We couldn't find your guided hypnosis</h1><div class="script">let's sort it out.</div></div>
       <p class="muted" style="margin:0">You're signed in as ${esc(S.email || '')}, but there's no purchase linked to this email yet. If you bought with another email, sign out and use that one. Otherwise, write to <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a> and I'll help you.</p>
       <button class="button ghost" data-act="signout">Sign out</button><div class="spacer"></div></section>`;
   }

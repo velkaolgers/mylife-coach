@@ -3,7 +3,7 @@
    - Audio: served from the 'deeprest-audio' cache when saved on the phone (with Range
      support, which iPhone Safari needs to play and seek), otherwise from the network.
    Live note: signed R2 URLs carry a changing ?token=, so audio is matched ignoring the query. */
-const SHELL = 'deeprest-shell-v15';
+const SHELL = 'deeprest-shell-v16';
 const AUDIO = 'deeprest-audio';
 const FONTS = 'deeprest-fonts';
 const SHELL_FILES = [
