@@ -602,20 +602,20 @@
       <div class="title-block"><h1>Start Here</h1><div class="script">how to listen.</div></div>
       <div class="prose">
         <p>Thank you for choosing <b>From Racing Mind to Deep Sleep</b>. These three guided hypnosis recordings are made for the end of your day, for the moment you turn off the light and your mind would still like to keep talking. Each one gently leads you towards sleep, so you can simply press play, lie back and let the voice do the work.</p>
-        <h2>The three guided hypnosis recordings</h2>
+        <h2>Your three recordings</h2>
         <ul>
           <li><b>Mental Reset</b>: for evenings when the day keeps replaying. It helps you let go of what you're still carrying from it, and gives you a calm signal (your right hand resting over your heart).</li>
           <li><b>Natural Sleep Reset</b>: for evenings when your thoughts keep jumping ahead. It reminds your body how to drift into sleep naturally.</li>
-          <li><b>Deep Rest</b>: for evenings when your body still feels switched on. A slower guided hypnosis that eases you into deep rest, with the signal words <i>deep rest</i>.</li>
+          <li><b>Deep Rest</b>: for evenings when your body still feels switched on. A slower one that eases you into deep rest, with the signal words <i>deep rest</i>.</li>
         </ul>
         <h2>Where to begin</h2>
-        <p>For your first week, try each guided hypnosis on a different evening, starting with <b>Mental Reset</b>. Notice which one feels most like <i>yours</i>. Then listen to it <b>every night for about three weeks (21 nights)</b>. You're always free to switch on an evening that asks for something different.</p>
+        <p>For your first week, try each one on a different evening, starting with <b>Mental Reset</b>. Notice which one feels most like <i>yours</i>. Then listen to it <b>every night for about three weeks (21 nights)</b>. You're always free to switch on an evening that asks for something different.</p>
         <h2>Getting the most from your listening</h2>
         <ul>
           <li><b>Listen in bed</b>, when you're ready to sleep, with the lights low.</li>
           <li><b>Voice only, calm music or soft tones</b>: choose what feels best. With music or tones, the sound continues softly after the voice and slowly fades out.</li>
           <li><b>Headphones or speaker</b>, whichever is more comfortable. Keep the volume soft.</li>
-          <li><b>Set your phone to Do Not Disturb or airplane mode.</b> Keep the guided hypnosis recordings on your phone first (More → Listen offline) and they play without internet, at home or on a plane.</li>
+          <li><b>Set your phone to Do Not Disturb or airplane mode.</b> Keep the recordings on your phone first (More → Listen offline) and they play without internet, at home or on a plane.</li>
           <li><b>Falling asleep before the end is perfectly fine.</b> The night is ticked for you once you're two-thirds in.</li>
           <li><b>There's nothing to do right.</b> A wandering mind is part of the process.</li>
           <li><b>Use your signal at night.</b> If you wake in the night, the hand over your heart or the words <i>deep rest</i> can help you settle again.</li>
