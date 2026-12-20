@@ -3,12 +3,12 @@
    - Audio: served from the 'deeprest-audio' cache when saved on the phone (with Range
      support, which iPhone Safari needs to play and seek), otherwise from the network.
    Live note: signed R2 URLs carry a changing ?token=, so audio is matched ignoring the query. */
-const SHELL = 'deeprest-shell-v17';
+const SHELL = 'deeprest-shell-v27';
 const AUDIO = 'deeprest-audio';
 const FONTS = 'deeprest-fonts';
 const SHELL_FILES = [
   './', 'index.html', 'app.css', 'live.js', 'app.js', 'manifest.webmanifest',
-  'img/logo.png', 'img/sleep-deep-rest.jpg', 'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png'
+  'img/logo.png', 'img/sleep-deep-rest.jpg', 'img/sleep-white-pillows.jpg', 'img/sleep-woman-white-curly-2.jpg', 'img/sleep-man-white-3.jpg', 'img/sleep-man-blue.jpg', 'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png'
 ];
 
 self.addEventListener('install', e => {

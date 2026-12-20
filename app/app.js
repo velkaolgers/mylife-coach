@@ -25,15 +25,40 @@
           line: 'let your body soften into deep rest.', voiceLen: 195
         },
         'bonus-3am': {
-          title: 'Back to sleep at 3 a.m.', evening: 'Woke up in the night', bonus: true,
+          title: 'Back to sleep at 3 a.m.', evening: 'Woke up in the night?', bonus: true,
           line: 'a short audio for waking in the night.', voiceLen: 195
         }
       },
       choices: ['mental-reset', 'natural-sleep-reset', 'audio-3'],
+      // 20 Dec: approved by Velka after the expert-language panel review: one encouraging line per night listened (index = nights listened)
+      encourage: [
+        'Your first evening is waiting for you, and every evening you listen will appear here, one by one.',
+        'One evening of rest has already given your mind a taste of letting go, and tonight you can simply do it again.',
+        'Two evenings in, my voice may already feel familiar, and your body may find its own calm breathing a little sooner.',
+        'Every evening you listen is a small step, and small steps, taken night after night, are how an easier way of falling asleep quietly settles in.',
+        'Every time you press play, you remind your mind that the end of the day is a safe place to rest.',
+        'Like a path through the grass, the way to sleep becomes easier the more often you walk it.',
+        'You were born knowing how to sleep deeply and naturally, and each evening you listen invites that back, step by step.',
+        'One week of quiet evenings, and you may already be outgrowing the old habit of carrying the day into bed.',
+        'The real change often shows itself in small things first: a softer evening, a quicker drift, a calmer morning.',
+        'You are teaching your body a rhythm it has always known, one gentle evening at a time.',
+        'You have given yourself ten evenings of rest, and that kind of care often shows in calmer evenings and easier mornings.',
+        'Like water slowly shaping a stone, the gentle repetition does its work for your sleep while you simply listen.',
+        'Notice what has changed since your first night, however small, and let it count.',
+        'Your mind is learning that it may put the day down when the light goes out.',
+        'Two weeks of quiet evenings, and this new way of resting is becoming more and more your own.',
+        'Each night you listen adds a little more ease to the next one.',
+        'Rest is a skill your body has always had, and every evening you listen helps you remember it a little more.',
+        'Some nights the mind is quieter, some nights it needs a little longer, and both are part of teaching your mind a calmer way into sleep.',
+        'Whatever kind of night it was, every evening you listened still counts, and the next one builds on it.',
+        'Two more evenings to go. Notice how familiar the way into sleep has become.',
+        'Your next evening is your twenty-first, so let yourself enjoy it, knowing how far you have come.',
+        'You have given yourself twenty-one evenings of rest, night after night, and everything you practised stays with you, and the recordings are always here when you want to return, for a single night, a few evenings, or a whole new round.'
+      ],
       // DRAFT notes from Velka, shown once when a milestone is reached (wording to approve)
       notes: {
         7: {
-          title: 'One week of evenings',
+          title: 'One week of quiet evenings',
           body: [
             'You\'ve given yourself seven evenings of rest, and that matters more than how each night went.',
             'Some nights the mind is quieter, some nights it needs a little longer. Both are part of it. Keep going; the gentle repetition is where the change happens.'
@@ -42,15 +67,15 @@
         14: {
           title: 'Two weeks',
           body: [
-            'By now your mind is getting to know the voice, the breathing, the moment of letting go.',
-            'Maybe you drift off a little sooner, or the evenings feel less like a battle. Notice what has changed, however small. Seven more evenings to go.'
+            'By now my voice may feel familiar, and your body may find its own calm breathing more easily.',
+            'Maybe you drift off a little sooner, or bedtime starts to feel like something you look forward to. Notice what has changed, however small. Seven more evenings to go.'
           ]
         },
         21: {
           title: 'Twenty-one evenings',
           body: [
-            'Thank you for giving yourself this time, night after night. What you\'ve practised stays with you. Keep listening whenever you like, or start a new round.',
-            'If these evenings helped you, would you share a few words? It helps other women find their way to rest. And if you\'d like to look at what keeps you awake together, I\'d love to work with you personally.'
+            'Thank you for giving yourself this time, night after night. Keep listening whenever you like, or start a new round.',
+            'If these evenings helped you, would you share a few words? It helps others find their way to rest.'
           ],
           review: true
         }
@@ -214,10 +239,26 @@
     if (h < 12) return 'Good morning';
     return 'Good afternoon';
   }
-  function applyTheme() {
-    if (S.theme === 'auto') document.documentElement.removeAttribute('data-theme');
-    else document.documentElement.setAttribute('data-theme', S.theme);
+  // 19 Dec: 'auto' follows the clock (night look 19:00 to 07:00), not the phone setting
+  const NIGHT_FROM = 19, NIGHT_UNTIL = 7;
+  function themeNow() {
+    if (S.theme === 'light' || S.theme === 'dark') return S.theme;
+    const h = new Date().getHours();
+    return (h >= NIGHT_FROM || h < NIGHT_UNTIL) ? 'dark' : 'light';
   }
+  // 20 Dec (Velka): the woman and the man take turns, one evening each. An evening runs from 7 a.m. to 7 a.m., so after midnight it is still the same person.
+  function sleeperNow() {
+    const d = new Date(Date.now() - 7 * 3600e3);
+    const day = Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000);
+    return day % 2 ? 'man' : 'woman';
+  }
+  function applyTheme() {
+    const t = themeNow();
+    document.documentElement.setAttribute('data-theme', t);
+    document.documentElement.setAttribute('data-sleeper', sleeperNow());
+    document.querySelectorAll('meta[name="theme-color"]').forEach(m => { m.removeAttribute('media'); m.setAttribute('content', t === 'dark' ? '#2b2129' : '#F1F0E8'); });
+  }
+  setInterval(() => { if (S.theme === 'auto' && document.documentElement.getAttribute('data-theme') !== themeNow()) applyTheme(); }, 60000);
   const canCache = () => 'caches' in window && window.isSecureContext;
 
   function nightCells(tall) {
@@ -343,47 +384,40 @@
         <div class="card soft"><div class="grid7">${nightCells().join('')}</div></div>
         <p class="muted" style="margin:0">Keep listening whenever you like. Starting a new round gives you a fresh tracker; your first round stays saved.</p>
         <button class="button" data-act="new-round">Start a new round</button>
-        <a class="button ghost" href="#/play/${S.pick}">Listen tonight without a new round</a>
+        <a class="button ghost" href="#/play/${PROG.choices.includes(S.pick) ? S.pick : PROG.choices[0]}">Listen tonight without a new round</a>
       </section>`;
     }
     const n = tonightNo();
     const done = listenedToday();
-    const choice = PROG.choices.map(id => {
+    // 20 Dec (Velka): the bonus is a fourth tile in the same style; the play button shows only on the chosen tile
+    const choice = PROG.choices.concat('bonus-3am').map(id => {
       const s = PROG.sessions[id];
       const ok = isAvailable(id);
       const sel = S.pick === id && ok;
       // 17 Dec: the chosen evening gets its own play button, so playback starts right there (no scrolling)
       return `<div class="choice-row"><button type="button" class="choice${sel ? ' has-play' : ''}" data-pick="${id}" aria-pressed="${S.pick === id}"${ok ? '' : ' disabled style="opacity:.55"'}>
-        <span class="label">${esc(s.evening)}</span><span class="session">${esc(s.title)}${ok ? '' : ' · arriving soon'}</span></button>${sel ? `<a class="choice-play" href="#/play/${id}" aria-label="Play ${esc(s.title)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path transform="translate(-1.3 0)" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></a>` : ''}</div>`;
+        <span class="label">${esc(s.evening)}</span><span class="session">${s.bonus ? (ok ? 'Your bonus: ' + esc(s.title) : 'Your bonus is arriving soon') : esc(s.title) + (ok ? '' : ' · arriving soon')}</span></button>${sel ? `<a class="choice-play" href="#/play/${id}" aria-label="Play ${esc(s.title)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path transform="translate(-1.3 0)" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></a>` : ''}</div>`;
     }).join('');
     const reminderNudge = done && !S.reminder
       ? `<a class="card soft" href="#/reminder" style="text-decoration:none"><div class="card-row"><span>Remind me tomorrow evening</span>${chev}</div></a>` : '';
-    return `<section class="screen">
+    const startHint = listened() === 0 && !done
+      ? `<p class="start-hint">Not sure where to begin? Start with <b>Mental Reset</b>.</p>` : '';
+    return `<section class="screen tonight-c">
+      <div class="hero-photo" aria-hidden="true"></div>
       <div class="logo"><span role="img" aria-label="mylife.coach"></span></div>
+      <div class="top-space"></div>
       <div class="title-block">
-        <div class="eyebrow">Night ${n} of ${PROG.nights}${done ? ' · listened' : ''}</div>
+        <div class="night-big">Night ${n} <small>of ${PROG.nights}${done ? ' · listened' : ''}</small></div>
         <h1>${greeting()}</h1>
         <div class="script">${done ? 'night ' + n + ' is ticked. sleep well.' : (greeting() === 'Good evening' ? 'your mind can rest now.' : 'tonight, your mind can rest again.')}</div>
       </div>
       ${noteCard()}
       ${checkinCard()}
-      <a class="card soft" href="#/nights" style="text-decoration:none">
-        <div class="card-row"><span>Your 21 nights${roundNo() > 1 ? ' · round ' + roundNo() : ''}</span><span>${listened()} listened</span></div>
-        <div class="grid7">${nightCells().join('')}</div>
-      </a>
       <div class="choices" role="group" aria-label="Which evening is it tonight?">
         <h2>Which evening is it tonight?</h2>
+        ${startHint}
         ${choice}
       </div>
-      <div class="spacer"></div>
-      ${isAvailable('bonus-3am') ? `<a class="bonus-card" href="#/play/bonus-3am" aria-label="Play your bonus: Back to sleep at 3 a.m.">
-        <span class="bonus-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></span>
-        <span class="bonus-text"><b>Woke up in the night?</b><span>Your bonus: Back to sleep at 3 a.m.</span></span>
-        <span class="bonus-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path transform="translate(-1.3 0)" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span>
-      </a>` : `<div class="bonus-card" style="opacity:.6">
-        <span class="bonus-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></span>
-        <span class="bonus-text"><b>Woke up in the night?</b><span>Your bonus is arriving soon</span></span>
-      </div>`}
       ${reminderNudge}
       <div class="link-row"><span>Listen in bed. Never while driving.</span></div>
     </section>`;
@@ -399,17 +433,41 @@
       const v = x && x.sleep ? x.sleep : 0;
       bars.push(`<div class="bar" title="${v ? 'Night ' + (i + 1) + ': ' + SLEEP_WORDS[v - 1] : ''}"><span style="height:${v ? 14 + v * 14 : 4}%${v ? '' : ';opacity:.25'}"></span></div>`);
     }
-    return `<div class="card">
+    const noted = nights.filter(x => x.sleep).length;
+    return `<a class="card trend-c" href="#/sleep-story">
       <div class="card-row"><span>How you slept</span><span class="muted" style="font-weight:400;font-size:12px">your morning notes</span></div>
-      <div class="bars" role="img" aria-label="How you slept each night">${bars.join('')}</div>
-      <div class="bar-legend"><span>Restless</span><span>Deep</span></div>
-    </div>`;
+      <div class="trend-chart"><div class="trend-scale"><span>Deep</span><span>Restless</span></div>
+      <div class="bars" role="img" aria-label="How you slept each night">${bars.join('')}</div></div>
+      <div class="trend-foot"><span>${noted} morning note${noted === 1 ? '' : 's'} so far</span><span class="trend-more">See each night<span aria-hidden="true"> ›</span></span></div>
+    </a>`;
+  }
+
+  // 20 Dec: the sleep notes in detail (tap on "How you slept")
+  function screenSleepStory() {
+    const nights = round().nights.filter(x => x.sleep);
+    const good = nights.filter(x => x.sleep >= 4);
+    const count = {}; good.forEach(x => { count[x.session] = (count[x.session] || 0) + 1; });
+    const best = Object.keys(count).sort((a, b) => count[b] - count[a])[0];
+    const rows = nights.slice().reverse().map(x => `<div class="story-row">
+        <div><b>Night ${x.n}</b><span class="muted small">${esc(PROG.sessions[x.session] ? PROG.sessions[x.session].title : '')}${SOUNDS[x.sound] ? ' · ' + SOUNDS[x.sound].label : ''}</span></div>
+        <div class="story-rate"><span class="dots">${[1,2,3,4,5].map(i => `<i class="${i <= x.sleep ? 'on' : ''}"></i>`).join('')}</span><span>${SLEEP_WORDS[x.sleep - 1]}</span></div>
+      </div>`).join('');
+    return `<section class="screen alt">
+      <a class="back" href="#/nights">← 21 nights</a>
+      <div class="title-block"><h1>How you slept</h1><div class="script">your own story of rest.</div></div>
+      <div class="card soft story-sum">
+        <div><span class="big">${good.length}</span> of ${nights.length} noted nights felt good or deep</div>
+        ${best ? `<div>Most often after <b>${esc(PROG.sessions[best].title)}</b></div>` : ''}
+      </div>
+      <div class="card">${rows || '<p class="muted" style="margin:0">Your morning notes will appear here.</p>'}</div>
+      <p class="muted small" style="margin:0">Only for you. You can switch the notes off or delete them in <a href="#/sleep-notes">Morning sleep notes</a>.</p>
+    </section>`;
   }
 
   function screenNights() {
     const weeks = [0, 1, 2].map(w => {
       const cells = nightCells(true).slice(w * 7, w * 7 + 7).join('');
-      return `<div><div class="week-label">WEEK ${w + 1}</div><div class="grid7">${cells}</div></div>`;
+      return `<div><div class="week-label">Week ${w + 1}</div><div class="grid7">${cells}</div></div>`;
     }).join('');
     const fav = favourite();
     return `<section class="screen alt">
@@ -417,16 +475,16 @@
         <h1>Your 21 nights</h1>
         <div class="script">each night, it becomes a little easier.</div>
       </div>
-      <div class="stats">
-        <div class="stat"><div class="big">${listened()}</div><div class="lbl">nights listened${roundNo() > 1 ? ' · round ' + roundNo() : ''}</div></div>
-        <div class="stat"><div class="mid">${fav ? esc(fav) : '—'}</div><div class="lbl">${fav ? 'your favourite so far' : 'your favourite will show here'}</div></div>
+      <div class="count-c"><span class="big">${listened()}</span><span class="of">of ${PROG.nights} nights listened${roundNo() > 1 ? ' · round ' + roundNo() : ''}</span></div>
+      <p class="fav-c">${fav ? `Your favourite so far: <b>${esc(fav)}</b>` : 'Your favourite will show here'}</p>
+      <div class="weeks-c">${weeks}</div>
+      <div class="night-cards">
+        <div class="encourage${complete() ? ' celebrate' : ''}"><p>${esc(PROG.encourage[Math.min(listened(), PROG.encourage.length - 1)])}</p></div>
       </div>
-      <div class="card">${weeks}</div>
-      <p class="muted" style="margin:0;font-size:13px;text-align:center">Your 21 nights, quietly counted. Your guided hypnosis recordings wait for you on <a href="#/tonight">Tonight</a>.</p>
+      ${complete() ? '<button class="button" data-act="new-round">Start a new round</button>' : ''}
       ${trendCard()}
-      ${complete()
-        ? '<button class="button" data-act="new-round">Start a new round</button>'
-        : '<div class="card soft" style="font-size:13px;line-height:1.55"><div><b style="font-weight:600">Missed a night?</b> That\'s completely fine. Simply continue tonight; your subconscious mind remembers.</div></div>'}
+      ${complete() ? '' : '<div class="night-cards"><div class="card soft missed-c"><div><b style="font-weight:600">Missed a night?</b> That\'s completely fine. Simply continue tonight; your subconscious mind remembers.</div></div></div>'}
+      ${complete() ? '' : '<p class="muted" style="margin:0;font-size:13px;text-align:center">Your 21 nights, quietly counted. Your guided hypnosis recordings wait for you on <a href="#/tonight">Tonight</a>.</p>'}
     </section>`;
   }
 
@@ -439,16 +497,17 @@
         ${isAvailable('bonus-3am') ? `<a href="#/play/bonus-3am"><span>Your bonus: Back to sleep at 3 a.m.<br><span class="hint">For waking in the night</span></span>${chev}</a>` : ''}
         <a href="#/offline"><span>Listen offline<br><span class="hint">Keep your guided hypnosis on this phone, or download it</span></span>${chev}</a>
         <a href="#/reminder"><span>Nightly reminder<br><span class="hint">${r ? 'Set for ' + esc(r.time) : 'Not set yet'}</span></span>${chev}</a>
-        <a href="#/start-here"><span>Start Here<br><span class="hint">How to listen, and listening safely</span></span>${chev}</a>
-        <a href="mailto:velkaolgers@gmail.com?subject=Something%20not%20working%20in%20the%20Deep%20Rest%20app"><span>Something not working?<br><span class="hint">Write to me at velkaolgers@gmail.com, and I'll help you</span></span>${chev}</a>
+        <a href="#/start-here"><span>Start here<br><span class="hint">How to listen, and listening safely</span></span>${chev}</a>
+        <a href="#/sleep-notes"><span>Morning sleep notes<br><span class="hint">${S.checkin.consent === true ? 'On' : 'Off'}</span></span>${chev}</a>
+        <a href="mailto:velka@mylife.coach?subject=Something%20not%20working%20in%20the%20Deep%20Rest%20app"><span>Something not working?<br><span class="hint"><u>Write to me here</u>, and I'll help you</span></span>${chev}</a>
         <a href="#/terms"><span>Terms of use<br><span class="hint">And how your information is handled</span></span>${chev}</a>
         ${seen.length ? `<a href="#/notes"><span>Notes from Velka<br><span class="hint">${seen.length} note${seen.length === 1 ? '' : 's'}</span></span>${chev}</a>` : ''}
       </div>
       <a class="card soft" href="#/review" style="text-decoration:none;gap:4px">
         <div class="card-row" style="font-size:15px"><span>How are your evenings?</span>${chev}</div>
-        <div style="font-size:13px">${S.review ? 'Thank you for your words. You can add to them any time.' : 'I\'d love to hear how it\'s going. A few honest words help me, and help other women find their way to rest.'}</div>
+        <div style="font-size:13px">${S.review ? 'Thank you for your words. You can add to them any time.' : 'I\'d love to hear how it\'s going. A few honest words help me, and help others find their way to rest.'}</div>
       </a>
-      <div class="card feature">
+      ${listened() >= 7 ? `<div class="card feature">
         <div class="eyebrow" style="font-size:11px">Your next step</div>
         <div style="font-size:16px;font-weight:600">Whenever you'd like a little more support</div>
         <div style="font-size:13px;opacity:.9"><b style="font-weight:600">Questions along the way?</b> A free 30-minute call with me.</div>
@@ -457,9 +516,15 @@
         ${S.code ? `<div class="code">${esc(S.code.value)}</div>
         <div style="font-size:12px;opacity:.7">Valid for 30 days, until ${niceDate(S.code.until)}</div>` : '<div style="font-size:12px;opacity:.7">Your personal code arrives with your purchase email. It is valid for 30 days.</div>'}
         <button class="button" data-act="book">Book my personal session</button>
+      </div>` : ''}
+      <div class="appearance">
+        <h2>Look of the app</h2>
+        <div class="seg light-seg-c" role="radiogroup" aria-label="Look of the app">
+          ${[['auto', 'Automatic'], ['light', 'Day'], ['dark', 'Night']].map(([k, v]) => `<button type="button" role="radio" data-theme-set="${k}" aria-checked="${S.theme === k}">${v}</button>`).join('')}
+        </div>
+        <p class="hint-c">Automatic: the night look from 7 p.m. to 7 a.m.</p>
       </div>
       <div class="rows">
-        <button class="row" data-go="#/sleep-notes"><span>Morning sleep notes<br><span class="hint">${S.checkin.consent === true ? 'On' : 'Off'}</span></span>${chev}</button>
         <button class="row" data-act="signout"><span>Sign out<br><span class="hint">${esc(S.email || '')}</span></span>${chev}</button>
       </div>
       ${LIVE ? '' : `<div class="card">
@@ -511,7 +576,7 @@
         <label class="field">Your first name <span class="muted small" style="font-weight:400">(optional)</span>
           <input type="text" name="name" autocomplete="given-name" value="${esc(r.name || '')}">
         </label>
-        <label class="check"><input type="checkbox" name="quote" ${r.quote ? 'checked' : ''}> <span>Velka may quote my words on her website and social media, with my first name only.</span></label>
+        <label class="check"><input type="checkbox" name="quote" ${r.quote ? 'checked' : ''}> <span>Yes, Velka may share my words, with my first name only, on her website and social media, so someone else can find their way to calmer nights too.</span></label>
         <button class="button" type="submit">Send to Velka</button>
       </form>
     </section>`;
@@ -523,6 +588,7 @@
     return `<section class="screen alt">
       <a class="back" href="#/more">← More</a>
       <div class="title-block"><h1>Morning sleep notes</h1><div class="script">only for you.</div></div>
+      <p style="margin:0">Change often arrives quietly, and one morning you may simply notice that you fell asleep a little sooner. Your morning notes keep those small moments for you. Over 21 nights they become your own story of rest, showing you which recording you enjoy most, which evenings feel easiest and how your nights are changing. One tap a morning is all it takes, and you can switch it on or off whenever you like.</p>
       <p class="muted" style="margin:0">After a night you listened, the app asks the next morning how you slept, in one tap. You see your notes on the 21 nights page. They're stored with your account so they follow you to another phone, and you can delete them any time.</p>
       <div class="card">
         <button class="button${on ? ' ghost' : ''}" data-act="${on ? 'consent-no' : 'consent-yes'}">${on ? 'Switch off' : 'Switch on'}</button>
@@ -582,7 +648,7 @@
       ${back}
       <div class="title-block"><h1>Terms of use</h1><div class="script">From Racing Mind to Deep Sleep.</div></div>
       <div class="prose">
-        ${sec('Your terms', ['These are the terms for <b>From Racing Mind to Deep Sleep</b>, this listening app and the bonus audio, offered by MyLife.Coach, Velka Olgers (KvK 89343131). The full <a href="https://mylife.coach/terms" target="_blank" rel="noopener">Terms &amp; Cancellation Policy</a> and <a href="https://mylife.coach/privacy" target="_blank" rel="noopener">Privacy Policy</a> are on my website, including your 30-day money-back guarantee and your 14-day right of withdrawal. Questions? Email <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a>.'])}
+        ${sec('Your terms', ['These are the terms for <b>From Racing Mind to Deep Sleep</b>, this listening app and the bonus audio, offered by MyLife.Coach, Velka Olgers (KvK 89343131). The full <a href="https://mylife.coach/terms" target="_blank" rel="noopener">Terms &amp; Cancellation Policy</a> and <a href="https://mylife.coach/privacy" target="_blank" rel="noopener">Privacy Policy</a> are on my website, including your 30-day money-back guarantee and your 14-day right of withdrawal. Questions? Email <a href="mailto:velka@mylife.coach">velka@mylife.coach</a>.'])}
         ${sec('Listening safely', [[
           '<b>Never listen while driving</b>, operating machinery, or doing anything that needs your full attention. Only listen when it\'s safe to relax and fall asleep.',
           'Please don\'t use the hypnosis recordings without your doctor\'s advice if you have epilepsy or seizures, a psychotic condition, a severe mental health condition, or if you\'re in treatment for trauma.',
@@ -599,7 +665,7 @@
     const back = S.agreed ? '<a class="back" href="#/more">← More</a>' : '<a class="back" href="#/welcome">← Back</a>';
     return `<section class="screen alt${S.agreed ? '' : ' no-tabs'}">
       ${back}
-      <div class="title-block"><h1>Start Here</h1><div class="script">how to listen.</div></div>
+      <div class="title-block"><h1>Start here</h1><div class="script">how to listen.</div></div>
       <div class="prose">
         <p>Thank you for choosing <b>From Racing Mind to Deep Sleep</b>. These three guided hypnosis recordings are made for the end of your day, for the moment you turn off the light and your mind would still like to keep talking. Each one gently leads you towards sleep, so you can simply press play, lie back and let the voice do the work.</p>
         <h2>Your three recordings</h2>
@@ -630,9 +696,8 @@
           <li>These guided hypnosis recordings are for adults (18+).</li>
         </ul>
         <h2>A question?</h2>
-        <p>Simply write to me at <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a>. I'd love to hear how your evenings change.</p>
+        <p>Simply write to me at <a href="mailto:velka@mylife.coach">velka@mylife.coach</a>. I'd love to hear how your evenings change.</p>
         <p class="script" style="margin:0">Velka</p>
-        <p class="muted small" id="safety-end">Draft text from "DRAFT_Start Here" (not approved yet). The desk/meeting line is changed to night use; the sound and offline lines are new.</p>
       </div>
     </section>`;
   }
@@ -751,7 +816,7 @@
         </div>
         <div class="spacer"></div>
         ${markBtn}
-        <div class="note">Falling asleep before the end is perfectly fine.</div>
+        <div class="note">Falling asleep before the end is perfectly fine. As your mind drifts off, your subconscious keeps listening, gently taking in everything it needs for deeper, easier sleep.</div>
       </div>
       <div class="lightsout" data-lightsout aria-hidden="true">
         <div class="lo-time" data-lo-time></div>
@@ -969,7 +1034,7 @@
     return `<section class="screen no-tabs">
       <div class="logo"><span role="img" aria-label="mylife.coach"></span></div><div class="spacer"></div>
       <div class="title-block"><h1>We couldn't find your guided hypnosis</h1><div class="script">let's sort it out.</div></div>
-      <p class="muted" style="margin:0">You're signed in as ${esc(S.email || '')}, but there's no purchase linked to this email yet. If you bought with another email, sign out and use that one. Otherwise, write to <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a> and I'll help you.</p>
+      <p class="muted" style="margin:0">You're signed in as ${esc(S.email || '')}, but there's no purchase linked to this email yet. If you bought with another email, sign out and use that one. Otherwise, write to <a href="mailto:velka@mylife.coach">velka@mylife.coach</a> and I'll help you.</p>
       <button class="button ghost" data-act="signout">Sign out</button><div class="spacer"></div></section>`;
   }
 
@@ -997,6 +1062,7 @@
       case 'notes': html = screenNotes(); tab = 'more'; break;
       case 'review': html = screenReview(); tab = 'more'; break;
       case 'sleep-notes': html = screenSleepNotes(); tab = 'more'; break;
+      case 'sleep-story': html = screenSleepStory(); tab = 'nights'; break;
       case 'play': html = screenPlayer(arg); player = true; break;
       default: html = screenTonight(); tab = 'tonight';
     }
