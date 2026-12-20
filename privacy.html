@@ -218,7 +218,7 @@ h1.as-h2{font-weight:700;font-size:clamp(28px,3.6vw,42px);line-height:1.18;lette
 <main>
 <article class="legal"><h1>Privacy Policy</h1>
 <h2>1. Who is responsible</h2>
-<p>MyLife.Coach, Velka Olgers, KvK 89343131 (registered business details at <a href="https://www.kvk.nl">kvk.nl</a>), is responsible for your personal data. Questions or requests: please contact my team at <a href="mailto:velkaolgers@gmail.com">velkaolgers@gmail.com</a>.</p>
+<p>MyLife.Coach, Velka Olgers, KvK 89343131 (registered business details at <a href="https://www.kvk.nl">kvk.nl</a>), is responsible for your personal data. Questions or requests: please contact my team at <a href="mailto:velka@mylife.coach">velka@mylife.coach</a>.</p>
 <h2>2. What I collect, and why</h2>
 <ul>
 <li><strong>When you sign up for a free guide or my emails:</strong> your name and email address, to send what you asked for and, if you agreed, my emails. You can unsubscribe in every email.</li>
@@ -267,7 +267,7 @@ var f=document.getElementById('contact-form');
 if(f)f.addEventListener('submit',function(ev){ev.preventDefault();var d=new FormData(f);
 if(FORM_ENDPOINT){fetch(FORM_ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}}).then(function(r){if(r.ok)f.reset();});return;}
 var body=d.get('message')+'\n\n'+d.get('name')+' ('+d.get('email')+')';
-location.href='mailto:velkaolgers@gmail.com?subject='+encodeURIComponent(d.get('subject')||'')+'&body='+encodeURIComponent(body);});
+location.href='mailto:velka@mylife.coach?subject='+encodeURIComponent(d.get('subject')||'')+'&body='+encodeURIComponent(body);});
 })();
 </script>
 </body>

@@ -533,7 +533,7 @@ var f=document.getElementById('contact-form');
 if(f)f.addEventListener('submit',function(ev){ev.preventDefault();var d=new FormData(f);
 if(FORM_ENDPOINT){fetch(FORM_ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}}).then(function(r){if(r.ok)f.reset();});return;}
 var body=d.get('message')+'\n\n'+d.get('name')+' ('+d.get('email')+')';
-location.href='mailto:velkaolgers@gmail.com?subject='+encodeURIComponent(d.get('subject')||'')+'&body='+encodeURIComponent(body);});
+location.href='mailto:velka@mylife.coach?subject='+encodeURIComponent(d.get('subject')||'')+'&body='+encodeURIComponent(body);});
 var links=[].slice.call(document.querySelectorAll('.tabs a'));
 var ids=['about','approach','services','testimonials','faq','contact'];
 function onScroll(){var y=window.scrollY+160,cur='';ids.forEach(function(id){var el=document.getElementById(id);if(el&&el.offsetTop<=y)cur=id;});
