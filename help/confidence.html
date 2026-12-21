@@ -290,5 +290,6 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.targ
  if(e.isIntersecting){if(!x.src){x.src=x.dataset.src;}if(!still){x.play().catch(function(){});}}else{x.pause();}});},{rootMargin:'200px'});
 v.forEach(function(x){io.observe(x);});})();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7c4d143ec5714d53b5f06c915db2ebb1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
