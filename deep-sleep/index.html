@@ -1,273 +1,583 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>From Racing Mind to Deep Sleep · mylife.coach</title>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mylife.coach/deep-sleep/">
 <meta property="og:title" content="From Racing Mind to Deep Sleep · mylife.coach">
-<meta property="og:description" content="A calming hypnosis ritual for body and mind, to unwrap quiet evenings and deep sleep all through the holidays.">
+<meta property="og:description" content="Three guided hypnosis recordings in your own listening app, one for each kind of sleepless evening.">
 <meta property="og:image" content="https://mylife.coach/deep-sleep/link-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Three guided hypnosis recordings and a 3 a.m. bonus in your own listening app, for evenings when your mind keeps working. €27 until 15 January.">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<meta name="description" content="Three guided hypnosis recordings for the evenings your mind keeps going, in your own listening app. By hypnotherapist Velka Olgers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,800&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--ink:#2b2129;--olive:#6c6f24;--muted:#6c6469;--cream:#F1F0E8;--white:#F9F9F8}
-*{box-sizing:border-box;min-width:0}
-html,body{margin:0}
-body{color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;background:#2b2129;min-height:100vh;overflow-x:clip}
-.bgf{position:fixed;inset:0;z-index:0;background:#2b2129 url(bg-tall.jpg) center bottom/cover}
-@media (min-aspect-ratio:1/1){.bgf{background-image:url(bg-wide.jpg)}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#snow{display:none}}
+:root{--white:#F9F9F8;--cream:#F1F0E8;--lime:#C1D339;--lime-soft:#EEF2CF;--olive:#929639;--olive-d:#6c6f24;--plum:#3B2639;--ink:#2b2129;--muted:#6c6469;--line:rgba(59,38,57,.12);--ph:#fff4d6;--ph-ink:#6a5310}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;font-weight:300;color:var(--ink);background:var(--white);line-height:1.75;font-size:16px}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.narrow{max-width:760px;margin:0 auto}
+.draft{background:var(--ph);color:var(--ph-ink);font-size:12px;text-align:center;padding:7px 16px}
+h2{font-weight:700;font-size:clamp(28px,3.6vw,42px);line-height:1.18;letter-spacing:-.01em;color:var(--plum)}
+em.hl{font-style:normal;background:linear-gradient(transparent 62%,var(--lime) 62%,var(--lime) 92%,transparent 92%)}
+.btn{display:inline-block;padding:15px 30px;border-radius:999px;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:all .25s;text-align:center;line-height:1.4}
+.btn-lime{background:var(--lime);color:var(--plum)}
+.btn-lime:hover{background:var(--plum);color:#fff}
+.btn-plum{background:var(--plum);color:#fff}
+.btn-plum:hover{background:var(--lime);color:var(--plum)}
+.btn-big{padding:19px 38px;font-size:14px}
+.sec{padding:100px 0}
+.sec.cream{background:var(--cream)}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--olive-d);margin-bottom:18px}
+.bar-title{text-align:center;margin-bottom:44px}
+.bar-title::before{content:"";display:block;width:60px;height:4px;border-radius:4px;background:var(--lime);margin:0 auto 24px}
+
+.hero-name{font-size:clamp(17px,1.7vw,21px);letter-spacing:.14em;margin-bottom:22px}
+.mid-cta{text-align:center;margin-top:44px}.mid-cta .under{font-size:13px;color:var(--muted);margin-top:12px}
+.player{display:flex;align-items:center;gap:16px;background:#fff;border-radius:999px;padding:10px 22px 10px 10px;margin-top:24px;max-width:620px}
+.player .pbtn{width:60px;height:60px;border-radius:50%;background:var(--plum);border:0;display:grid;place-items:center;flex:none;cursor:pointer;margin:0}
+.player .pbtn::after{content:none}
+.player .pbtn b{width:0;height:0;border-left:16px solid var(--lime);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:5px}
+.player .pbtn.on b{width:16px;height:18px;border:0;margin:0;background:linear-gradient(90deg,var(--lime) 0 6px,transparent 6px 10px,var(--lime) 10px 16px)}
+.ptrack{flex:1;display:flex;flex-direction:column;gap:8px}.ptrack span{font-size:14px;color:var(--muted)}
+.pbar2{position:relative;height:10px;border-radius:5px;background:rgba(146,150,57,.3);cursor:pointer}
+.pbar2::before{content:"";position:absolute;left:0;right:0;top:-17px;bottom:-17px}
+.pbar2 i{display:block;height:100%;width:0;border-radius:5px;background:var(--olive-d)}
+.ptime{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+/* placeholders: clearly marked, easy to spot and replace */
+.ph{background:var(--ph);color:var(--ph-ink);border:1.5px dashed #d9b85a;border-radius:12px;padding:2px 10px;font-size:.9em;font-weight:500;display:inline-block}
+.ph-block{background:var(--ph);color:var(--ph-ink);border:1.5px dashed #d9b85a;border-radius:18px;padding:18px 22px;font-size:14px;font-weight:500}
+.tag-tbc{display:inline-block;background:var(--ph);color:var(--ph-ink);border:1px dashed #d9b85a;border-radius:999px;padding:2px 10px;font-size:11.5px;font-weight:500;line-height:1.5}
+
+/* header: funnel style, no menu */
+.top{padding:18px 0;position:sticky;top:0;z-index:20;background:rgba(249,249,248,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid transparent}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo img{height:36px;width:auto}
+.top .btn{padding:14px 28px;font-size:13px}
+
+/* hero */
+.hero{padding:40px 0 100px}
+.hero-visual{margin-bottom:195px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.hero h1{font-weight:600;font-size:clamp(32px,4vw,52px);line-height:1.15;color:var(--plum);letter-spacing:-.025em}
+.hero h1 span{display:block}
+.hero .lead{margin:24px 0 30px;font-size:17.5px;line-height:1.8;color:var(--muted);max-width:540px}
+.price-row{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.price{display:flex;align-items:baseline;gap:12px}
+.price .now{font-weight:700;font-size:40px;color:var(--plum);line-height:1}
+.price .was{font-size:20px;color:var(--muted);text-decoration:line-through;text-decoration-color:var(--olive)}
+.price .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;background:var(--lime-soft);color:var(--olive-d);border-radius:999px;padding:4px 12px;align-self:center}
+.hero .small{margin-top:16px;font-size:13px;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-photo{border-radius:36px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:0 40px 70px -40px rgba(59,38,57,.55)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.bundle{position:absolute;left:-48px;bottom:auto;top:calc(100% - 95px);width:300px;background:var(--plum);color:#fff;border-radius:28px;padding:24px 24px 20px;box-shadow:0 30px 60px -30px rgba(59,38,57,.8)}
+.bundle .b-name{font-weight:600;font-size:16px;line-height:1.3;margin-bottom:14px}
+.bundle .b-name small{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);font-weight:600;margin-bottom:6px}
+.trk{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid rgba(255,255,255,.12);font-size:13.5px;color:#eee4ec}
+.trk .play{flex:none;width:28px;height:28px;border-radius:50%;background:var(--lime);display:grid;place-items:center}
+.trk .play::after{content:"";border-left:8px solid var(--plum);border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:2px}
+.wave{display:flex;align-items:center;gap:3px;height:26px;margin-top:10px}
+.wave i{display:block;width:3px;border-radius:3px;background:rgba(193,211,57,.75)}
+
+/* story */
+.story p{font-size:18px;line-height:1.9;color:var(--ink);margin-bottom:6px}
+.story p.gap{margin-top:22px}
+.story p.strong{font-weight:500;color:var(--plum)}
+
+/* recognition */
+.recog{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.recog .txt p{color:var(--ink);margin-bottom:14px;font-size:16.5px}
+.big-quote{background:var(--lime-soft);border-radius:36px;padding:56px 48px;text-align:center}
+.big-quote p{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(28px,3vw,38px);line-height:1.3;color:var(--plum)}
+.big-quote p+p{margin-top:18px;font-family:Poppins,sans-serif;font-style:normal;font-size:15px;color:var(--muted)}
+
+/* shift (dark) */
+.shift{background:var(--plum);color:#fff;text-align:center}
+.shift .kicker{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);font-weight:600;margin-bottom:28px}
+.nots{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:44px}
+.nots span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:10px 22px;font-size:15px;color:#eee4ec}
+.shift h2{color:#fff;font-size:clamp(30px,4vw,48px);max-width:820px;margin:0 auto}
+.shift h2 em{font-style:normal;color:var(--lime)}
+.shift .sub{max-width:620px;margin:24px auto 0;font-size:18px;line-height:1.8;color:#eee4ec}
+
+/* inside */
+.intro-prod{max-width:760px;margin:0 auto 56px;text-align:center}
+.intro-prod p{font-size:17px;color:var(--muted);margin-top:14px}
+.intro-prod p.strong{color:var(--plum);font-weight:500}
+.tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+.track{background:#fff;border:1px solid var(--line);border-radius:28px;padding:32px 28px;display:flex;flex-direction:column}
+.track .num{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.track .num b{font-weight:700;color:var(--olive);font-size:14px;letter-spacing:.08em}
+.track .num .play{width:44px;height:44px;border-radius:50%;background:var(--lime);display:grid;place-items:center}
+.track .num .play::after{content:"";border-left:12px solid var(--plum);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+.track h3{font-weight:600;font-size:21px;color:var(--plum);line-height:1.3;margin-bottom:8px}
+.track .tbc{margin-bottom:14px}
+.track p{font-size:15px;color:var(--ink);flex:1}
+.track .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.journey{display:flex;align-items:center;gap:14px;max-width:760px;margin:40px auto 0;font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--olive-d)}
+.journey .line{flex:1;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--plum),var(--lime))}
+.journey-note{text-align:center;max-width:620px;margin:16px auto 0;color:var(--muted);font-size:15.5px}
+.extras{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:36px}
+.extras span{background:var(--lime-soft);color:var(--olive-d);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:500}
+
+/* outcome */
+.band-photo{border-radius:36px;overflow:hidden;height:440px;box-shadow:0 40px 70px -45px rgba(59,38,57,.5);background:var(--cream)}
+.band-photo img{width:100%;height:100%;object-fit:cover}
+.outcome{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:64px}
+.steps{list-style:none;display:grid;gap:12px}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px 20px 15px 54px;position:relative;font-size:16px}
+.steps li::before{content:"";position:absolute;left:20px;top:20px;width:18px;height:18px;border-radius:50%;background:var(--lime);box-shadow:inset 0 0 0 5px var(--lime-soft)}
+.outcome .final{font-size:clamp(22px,2.4vw,28px);font-weight:600;color:var(--plum);line-height:1.4}
+
+/* for you + about */
+.for-card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--lime);border-radius:28px;padding:40px 44px;max-width:860px;margin:0 auto}
+.for-card p{font-size:18px;line-height:1.8;color:var(--plum);font-weight:400}
+.for-card p+p{margin-top:16px;font-size:16px;color:var(--muted)}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;background:var(--lime-soft);border-radius:36px;padding:56px;margin-top:64px}
+.about .pic{border-radius:28px;overflow:hidden;aspect-ratio:4/4.6}
+.about .pic img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.about h2{font-weight:800;font-style:italic;font-size:clamp(34px,4vw,50px);line-height:1;color:var(--olive-d);margin-bottom:22px}
+.about p{font-size:15.5px;margin-bottom:14px}
+.about p.lead{font-size:19px;font-weight:500;color:var(--plum)}
+.about p.cred{background:#fff;border-radius:20px;padding:20px 24px;border-left:4px solid var(--lime);margin-bottom:0}
+
+/* testimonials */
+.voices{background:var(--plum);color:#fff}
+.voices h2{color:#fff}
+.tcols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.t{background:rgba(255,255,255,.06);border:1.5px dashed rgba(255,244,214,.45);border-radius:24px;padding:28px}
+.t .stars{color:var(--lime);letter-spacing:3px;font-size:14px;margin-bottom:12px;opacity:.5}
+.t p{font-size:14.5px;line-height:1.7;color:#fff4d6;margin-bottom:16px}
+.t span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);font-weight:600}
+
+/* offer */
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.offer .txt p{font-size:17px;margin-bottom:14px}
+.offer .txt p.strong{font-weight:600;color:var(--plum);font-size:19px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:36px;padding:44px 40px;box-shadow:0 40px 70px -50px rgba(59,38,57,.55);text-align:center}
+.pcard h3{font-weight:600;font-size:22px;color:var(--plum);line-height:1.3}
+.pcard .price{justify-content:center;margin:20px 0 6px}
+.pcard .price .now{font-size:56px}
+.pcard .reg{font-size:13px;color:var(--muted);margin-bottom:24px}
+.pcard ul{list-style:none;display:grid;gap:10px;text-align:left;margin-bottom:28px}
+.pcard li{position:relative;padding-left:28px;font-size:15px}
+.pcard li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--lime)}
+.pcard .btn{width:100%}
+.pcard .ph-block{margin-top:18px;font-size:12.5px}
+.pay{display:flex;justify-content:center;gap:8px;margin-top:16px;font-size:12px;color:var(--muted)}
+
+/* faq */
+.faq-mini{max-width:860px;margin:0 auto}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 24px;margin-top:10px}
+summary{cursor:pointer;font-weight:600;color:var(--plum);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--olive);font-size:22px;line-height:1.2}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:#4a4249;font-size:15px}
+
+/* closing */
+.cta-band{background:var(--lime);border-radius:36px;padding:72px 40px;text-align:center}
+.cta-band p{font-size:18px;color:var(--plum);max-width:620px;margin:0 auto 6px}
+.cta-band p.big{font-size:clamp(24px,3vw,32px);font-weight:600;line-height:1.35;margin-bottom:18px}
+.cta-band .btn{margin-top:28px}
+.cta-band .note{margin:26px auto 0;max-width:640px;font-size:13.5px;font-style:normal;font-weight:400;line-height:1.65;color:#4a3d48;background:var(--cream);border-radius:18px;padding:16px 22px}
+
+footer{padding:36px 0 36px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none;margin-right:18px}
+
+/* mobile sticky buy bar */
+.buybar{display:none}
+
+@media (max-width:1000px){
+  .hero .wrap,.recog,.outcome,.offer{grid-template-columns:1fr;gap:44px}
+  .hero{padding:28px 0 80px}
+  .hero-visual{max-width:560px;margin:0 auto;width:100%}
+  .bundle{left:16px;right:16px;width:auto;bottom:auto;top:calc(100% - 95px)}
+  .hero-visual{margin-bottom:205px}
+  .tracks{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+  .tcols{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+  .about{grid-template-columns:1fr;padding:40px 32px;gap:32px}
+  .about .pic{max-width:420px;aspect-ratio:4/3.4}
+  .pcard{max-width:520px;margin:0 auto;width:100%}
+}
+@media (max-width:640px){
+  body{padding-bottom:78px}
+  .wrap{padding:0 16px}
+  .logo img{height:28px}
+  .top{padding:12px 0}
+  .top .btn{display:none}
+  .sec{padding:72px 0}
+  .hero h1{font-size:31px}
+  .hero .lead{font-size:16.5px}
+  .story p{font-size:16.5px}
+  .big-quote{padding:40px 24px;border-radius:28px}
+  .band-photo{height:240px;border-radius:28px}
+  .for-card{padding:28px 24px;border-radius:24px}
+  .for-card p{font-size:16.5px}
+  .about{padding:30px 20px;border-radius:28px}
+  .pcard{padding:36px 22px;border-radius:28px}
+  .cta-band{padding:52px 22px;border-radius:28px}
+  .journey{font-size:11px;gap:10px}
+  .hero-visual{margin-bottom:0}
+  .hero-photo{aspect-ratio:4/4.2;border-radius:28px}
+  .bundle{position:relative;left:auto;right:auto;top:auto;bottom:auto;margin:-50px 14px 0}
+  .nots span{font-size:14px}
+  .buybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(249,249,248,.97);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 16px;align-items:center;justify-content:space-between;gap:12px}
+  .buybar .p{line-height:1.2}
+  .buybar .p b{font-size:22px;color:var(--plum);font-weight:700}
+  .buybar .p s{font-size:13px;color:var(--muted);margin-left:6px}
+  .buybar .p small{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--olive-d);font-weight:600}
+  .buybar .btn{padding:13px 20px;font-size:12px}
+}
+
+/* additions for the Kern version */
+.hero h1.long{font-size:clamp(28px,3.2vw,42px);line-height:1.2}
+.bundle .trk.bonus{color:var(--lime)}
+.honest{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.honest .pic{margin-top:44px}
+.honest .pic{border-radius:32px;overflow:hidden;aspect-ratio:4/4.8;box-shadow:0 40px 70px -45px rgba(59,38,57,.5)}
+.honest .pic img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.honest p{font-size:17px;line-height:1.85;margin-bottom:16px}
+.honest .insight{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(24px,2.6vw,32px);line-height:1.3;color:var(--plum);background:var(--lime-soft);border-radius:24px;padding:26px 30px;margin:24px 0}
+.honest .cred{font-size:15.5px;font-weight:500;color:var(--plum);border-top:1px solid var(--line);padding-top:16px;margin-top:8px}
+.shift .sub{max-width:700px}
+.track .evening{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:var(--olive-d);line-height:1.3;margin-bottom:10px}
+.track .mins{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--muted);margin-top:18px}
+.bonus-strip{margin-top:20px;background:var(--plum);color:#fff;border-radius:28px;padding:36px 40px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+.bonus-strip .moon{width:56px;height:56px;border-radius:50%;background:var(--lime);box-shadow:inset -14px -6px 0 0 var(--plum)}
+.bonus-strip small{display:block;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);font-weight:600;margin-bottom:4px}
+.bonus-strip h3{font-weight:600;font-size:clamp(24px,2.6vw,30px);margin-bottom:8px}
+.bonus-strip p{color:#eee4ec;font-size:17px;line-height:1.75}
+.easy{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.phone{width:290px;margin:0 auto;background:#F9F9F8;border:10px solid var(--plum);border-radius:44px;padding:30px 18px 22px;box-shadow:0 40px 70px -40px rgba(59,38,57,.7)}
+.phone .ph-top{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--olive-d);font-weight:600}
+.phone .dots{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:10px 0 18px}
+.phone .dots i{height:8px;border-radius:4px;background:var(--line)}
+.phone .dots i.on{background:var(--lime)}
+.phone h4{font-weight:600;color:var(--plum);font-size:17px;line-height:1.3;margin-bottom:12px}
+.phone .opt{border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:13px;margin-bottom:8px;background:#fff}
+.phone .opt.sel{border-color:var(--lime);background:var(--lime-soft);font-weight:500;color:var(--plum)}
+.phone .play-big{margin-top:12px;background:var(--plum);color:#fff;border-radius:999px;padding:12px;text-align:center;font-size:13px;font-weight:600}
+.feats{list-style:none;display:grid;gap:14px}
+.feats li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 22px 18px 62px;position:relative;font-size:15.5px}
+.feats li b{display:block;font-weight:600;color:var(--plum);font-size:16.5px;margin-bottom:2px}
+.feats li::before{content:"";position:absolute;left:22px;top:22px;width:22px;height:22px;border-radius:50%;background:var(--lime);box-shadow:inset 0 0 0 6px var(--lime-soft)}
+.more-list{list-style:none;display:grid;gap:12px}
+.more-list li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 22px 16px 54px;position:relative;font-size:16px}
+.more-list li::before{content:"";position:absolute;left:20px;top:21px;width:18px;height:18px;border-radius:50%;background:var(--lime);box-shadow:inset 0 0 0 5px var(--lime-soft)}
+.pcard .anchor{font-size:14px;color:var(--plum);background:var(--lime-soft);border-radius:14px;padding:10px 14px;margin-bottom:22px}
+.pcard .under{font-size:12.5px;color:var(--muted);margin-top:14px}
+.pcard .promise{font-size:12px;color:var(--olive-d);margin-top:8px}
+.pcard .gift{font-size:13.5px;color:var(--plum);margin-top:14px;font-style:italic}
+.cta-band .imagine{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(26px,3vw,36px);line-height:1.35;color:var(--plum);max-width:760px;margin:0 auto}
+.sample-sec{padding-top:70px;padding-bottom:30px}
+.sample{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;background:var(--lime-soft);border-radius:36px;padding:44px 48px}
+.sample .sbtn{width:96px;height:96px;border-radius:50%;border:0;background:var(--plum);cursor:pointer;display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(59,38,57,.7)}
+.sample .sbtn.on::after{content:"";border:0;width:26px;height:30px;margin:0;background:linear-gradient(90deg,var(--lime) 0 35%,transparent 35% 65%,var(--lime) 65%)}
+.sample .sbtn:not(.on)::after{content:"";border-left:26px solid var(--lime);border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:6px}
+.sample h2{font-size:clamp(24px,2.8vw,34px);margin-bottom:12px}
+.sample p{font-size:16.5px;max-width:640px}
+.sample .snote{font-size:13px;color:var(--muted);margin-top:10px}
+@media (max-width:640px){.sample{grid-template-columns:1fr;padding:32px 24px;gap:20px}}
+@media (max-width:1000px){.honest,.easy{grid-template-columns:1fr;gap:40px}.honest .pic{max-width:420px;aspect-ratio:4/3.6}}
+@media (max-width:640px){.bonus-strip{grid-template-columns:1fr;padding:24px 22px}.honest p{font-size:16px}}
 </style>
 </head>
 <body>
-<div class="bgf" aria-hidden="true"></div>
-<canvas id="snow" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0"></canvas>
 
-<style>
-main{position:relative;z-index:1;padding:44px 16px 64px;display:flex;flex-direction:column;align-items:center;gap:22px}
-.brand{color:var(--white);font-weight:600;font-size:14px;letter-spacing:.04em}
-.brand img{display:block;width:160px;height:auto;opacity:.92}
-.gift-line{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:24px;color:var(--cream);margin:-10px 0 0;text-align:center;text-shadow:0 1px 10px rgba(0,0,0,.35)}
-.card{width:100%;max-width:480px;background:rgba(249,249,248,.95);border-radius:10px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.35);text-align:center}
-.pic{position:relative;aspect-ratio:4/5;background:url(pedestal.jpg) center/cover}
-.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(249,249,248,0) 86%,rgba(249,249,248,.95) 100%)}
-.in{padding:6px 30px 32px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.tag{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:23px;line-height:1.3;color:var(--olive)}
-h1{margin:0;font-size:25px;line-height:1.2;font-weight:600}
-.rule{width:56px;height:2px;background:var(--olive);opacity:.6}
-.price{font-size:28px;font-weight:600;line-height:1.1}
-.date{font-size:13px;color:var(--muted);margin-top:-8px}
-.best{margin:0;padding:12px 4px;border-top:1px solid rgba(108,111,36,.35);border-bottom:1px solid rgba(108,111,36,.35);font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:20px;line-height:1.4}
-ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;text-align:left;font-size:15px;line-height:1.5;align-self:stretch}
-li{display:flex;gap:10px}
-li svg{flex:none;margin-top:4px}
-.btn{display:block;align-self:stretch;text-align:center;background:var(--olive);color:var(--white);text-decoration:none;font-weight:500;font-size:16px;padding:16px 18px;border-radius:30px;margin-top:4px}
-.btn:hover,.btn:focus-visible{background:#2b2129;outline:none}
-.btn:focus-visible{box-shadow:0 0 0 3px var(--white),0 0 0 5px var(--olive)}
-.small{font-size:13px;color:var(--muted);margin:0;line-height:1.5}
-</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="https://mylife.coach"><img src="assets/logo.png" alt="Velka Olgers, life coach and hypnotherapist" width="991" height="162"></a>
+    <a class="btn btn-lime" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06?client_reference_id=kern">Start tonight · €27</a>
+  </div>
+</header>
+
 <main>
-<div class="brand"><img src="logo-cream.png" width="640" height="97" alt="mylife.coach · Velka Olgers"></div>
-<p class="gift-line">For yourself or someone you love</p>
+<!-- HERO -->
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow hero-name">From Racing Mind to Deep Sleep</span>
+    <h1 class="long">For the evenings your body lies still and your mind keeps working: what's really happening, and <em class="hl">how hypnosis helps you let go.</em></h1>
+    <p class="lead">Three guided hypnosis recordings in your own listening app, one for each kind of sleepless evening.</p>
+    <div class="price-row">
+      <a class="btn btn-lime btn-big" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06?client_reference_id=kern">Start tonight · €27</a>
+      <div class="price"><span class="now">€27</span><span class="lbl">Launch price</span></div>
+    </div>
+    <p class="small">€27 until Thursday 15 January, then €49.</p>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-photo"><img src="assets/sleep-awake-hands-at-night.webp" alt="A woman lying awake in bed at night, covering her face with her hands" width="1122" height="1402" fetchpriority="high"></div>
+    <div class="bundle" aria-hidden="true">
+      <div class="b-name"><small>3 hypnosis recordings + bonus</small>From Racing Mind to Deep Sleep</div>
+      <div class="trk"><span class="play"></span>Mental Reset</div>
+      <div class="trk"><span class="play"></span>Natural Sleep Reset</div>
+      <div class="trk"><span class="play"></span>Deep Rest</div>
+      <div class="trk bonus"><span class="play"></span><span><b style="font-weight:600">Bonus</b> · Back to sleep at 3 a.m.</span></div>
+      <div class="wave" id="wave"></div>
+    </div>
+  </div>
+</div></section>
 
-<article class="card">
-<div class="pic" role="img" aria-label="The listening app on a gold phone on a cream pedestal with earbuds, a green velvet ribbon, pine branches, pine cones and gold baubles in front of a deep green background"></div>
-<div class="in">
-<p class="tag">A calming hypnosis ritual for body and mind, to unwrap quiet evenings and deep sleep all through the holidays.</p>
-<h1>From Racing Mind to Deep Sleep</h1>
-<div class="rule"></div>
-<div class="price">€27</div>
-<div class="date">€27 until Thursday 15 January, then €49.</div>
-<p class="best">Best if you'd like the holidays to be when your evenings start feeling like yours again.</p>
-<ul id="ticks"></ul>
-<a class="btn" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06">Start my 21 quiet nights · €27</a>
-<p class="small">One-time payment, no subscription · Yours to keep: listen whenever you like</p>
-</div>
-</article>
+<!-- IF THAT'S YOU -->
+<section class="sec cream story"><div class="wrap narrow">
+  <h2 class="bar-title">If that's you, keep reading</h2>
+  <p>You know the moment. The lights are off, your body sinks into the mattress, and for about four seconds it feels wonderful.</p>
+  <p class="gap">Then, just as you start to drift, your mind switches the light back on and begins to replay your whole day: the thing you said at lunch, the thing you forgot to do, and a small preview of tomorrow, in case you'd like to worry about it early.</p>
+  <p class="gap strong">I'd like to explain why that happens, and what helped me, because I've been on both sides of it.</p>
+</div></section>
 
+<!-- HONEST STORY -->
+<section class="sec"><div class="wrap honest">
+  <div class="pic"><img src="assets/velka-garden.jpg" alt="Velka Olgers, hypnotherapist" width="1200" height="900" loading="lazy"></div>
+  <div>
+    <span class="eyebrow">I'll be honest with you</span>
+    <p>For years, I've guided people through stress, overthinking and the pressures of demanding lives, and sleep came up in almost every session. I understood it well, and I'd always been a deep sleeper myself.</p>
+    <p>Then last year I began waking at 3 a.m., night after night, and found myself on the other side of my own work: a woman who knew every relaxation technique by heart, lying in the dark, trying them one by one.</p>
+    <p class="insight">Knowing how to relax and actually being able to relax are two very different things.</p>
+    <p>Those nights showed me something I now recognise in almost everyone who struggles with sleep. Sleep isn't something we do. It's something the subconscious mind does for us, the same part of you that keeps your heart beating and your breath flowing all night long. The difficulty begins when the conscious mind won't hand over the night shift. It keeps going over the day and preparing for tomorrow, with the very best intentions, and the harder you try to sleep, the more awake it stays.</p>
+    <p>This is where hypnosis works so beautifully. It speaks directly to the part of you that already knows how to sleep, in the language it understands best: images, feelings and gentle repetition.</p>
+    <p class="cred">Velka Olgers · Transformational Life Coach &amp; Hypnotherapist · IAPCP-certified and accredited hypnotherapy practitioner · EMCC Global accredited coach · NLP Specialist, certified in Classic and New Code</p>
+  </div>
+</div></section>
+
+<!-- WHAT I RECORDED -->
+<section class="sec shift"><div class="wrap">
+  <p class="kicker">Hypnosis that meets you in the evening you're actually having</p>
+  <div class="nots"><span>"The day keeps replaying"</span><span>"My thoughts race ahead"</span><span>"My body won't switch off"</span></div>
+  <h2>Three guided hypnosis recordings, each created for <em>a different kind of evening.</em></h2>
+  <p class="sub">I brought together everything I know as a hypnotherapist, coach and NLP specialist, what I've learned from the people I guide, and what I discovered in my own sleepless nights. The result is three recordings made for capable, busy minds: for the women who hold everything together during the day and find that their mind keeps working long after the lights go out. A mind replaying the day needs something different from a mind racing ahead, or from a body that simply won't let go, so each recording is designed for one of those evenings.</p>
+</div></section>
+
+<!-- SESSIONS -->
+<section class="sec cream" id="inside"><div class="wrap">
+  <div class="intro-prod">
+    <span class="eyebrow">What's inside</span>
+    <h2>Choose by the evening you're having</h2>
+  </div>
+  <div class="tracks">
+    <article class="track">
+      <div class="num"><b>HYPNOSIS 01</b><span class="play" aria-hidden="true"></span></div>
+      <p class="evening">"The day keeps replaying"</p>
+      <h3>Mental Reset</h3>
+      <p>A guided hypnosis that gently loosens the day's hold on you and lets your mind come home to rest. In a comfortable trance, you see the day from a calm distance, as a wise observer would, and then experience from the inside the version of you who has already let it go. Before the recording ends, that calm is given a quiet, personal signal your body can return to, so the shift comes more easily with every night you listen.</p>
+      <p class="mins">About 13 minutes</p>
+    </article>
+    <article class="track">
+      <div class="num"><b>HYPNOSIS 02</b><span class="play" aria-hidden="true"></span></div>
+      <p class="evening">"My thoughts race ahead"</p>
+      <h3>Natural Sleep Reset</h3>
+      <p>A deep sleep hypnosis that reconnects you with something your body has known since the day you were born: how to fall asleep, all by itself. Layer by layer, you drift into deep relaxation, to the calm inner place where sleep begins, all by itself, and your natural rhythm is gently restored. Tomorrow can wait until tomorrow.</p>
+      <p class="mins">About 15 minutes</p>
+    </article>
+    <article class="track">
+      <div class="num"><b>HYPNOSIS 03</b><span class="play" aria-hidden="true"></span></div>
+      <p class="evening">"My body won't switch off"</p>
+      <h3>Deep Rest</h3>
+      <p>When your body still carries the tension of the day, long after your mind has let go, this one meets you there. A slow, deeply relaxing trance guides every part of your body into rest, one by one, until stillness feels completely natural. Along the way, two simple words become a sleep signal your subconscious learns to recognise, so each night the letting go begins a little sooner.</p>
+      <p class="mins">About 20 minutes</p>
+    </article>
+  </div>
+  <div class="bonus-strip">
+    <div class="moon" aria-hidden="true"></div>
+    <div><small>Bonus · back to sleep, gently and effortlessly</small><h3>Back to sleep at 3 a.m.</h3><p>For the moments when you wake in the middle of the night and your mind would like to start planning the day already. You stay just as you are, eyes closed, in the warmth of your bed, while my voice guides you gently and effortlessly back into deep sleep.</p></div>
+  </div>
+  <div class="mid-cta"><a class="btn btn-plum btn-big" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06?client_reference_id=kern">Start tonight · €27</a><p class="under">30-day refund if your evenings don't feel calmer</p></div>
+</div></section>
+
+
+<!-- SAMPLE -->
 <style>
-.panel{width:100%;max-width:620px;background:rgba(249,249,248,.94);border-radius:10px;padding:34px 32px;display:flex;flex-direction:column;gap:16px;box-shadow:0 10px 34px rgba(0,0,0,.25)}
-.panel p{margin:0}
-.panel h2{margin:0;font-size:23px;line-height:1.25;font-weight:600;text-align:center;text-wrap:balance}
-.eyebrow{font-size:12px;letter-spacing:.18em;font-weight:600;color:var(--olive);text-align:center;text-transform:uppercase}
-.lead{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:24px;line-height:1.35;color:var(--olive);text-align:center;text-wrap:balance}
-.quote{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:23px;line-height:1.35;color:var(--olive);text-align:center;border-top:1px solid rgba(108,111,36,.3);border-bottom:1px solid rgba(108,111,36,.3);padding:14px 6px}
-.cred{background:#F1F0E8;border-radius:8px;padding:16px 18px;font-size:14px;line-height:1.6;text-align:center}
-.cred b{display:block;font-size:16px;margin-bottom:2px}
-.cred .me{display:block;width:140px;height:140px;border-radius:50%;object-fit:cover;margin:0 auto 10px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.chips span{background:#F1F0E8;border:1px solid rgba(108,111,36,.35);border-radius:20px;padding:6px 14px;font-size:14px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:18px}
-.sess{border-top:1px solid rgba(108,111,36,.25);padding-top:18px;display:flex;flex-direction:column;gap:6px}
-.sess .k{font-size:12px;letter-spacing:.14em;font-weight:600;color:var(--olive)}
-.sess h3{margin:0;font-size:21px;font-weight:600}
-.sess.bonus{background:#F1F0E8;border:none;border-radius:8px;padding:18px}
-.player{display:flex;align-items:center;gap:14px;background:#F1F0E8;border-radius:40px;padding:10px 20px 10px 10px}
-.pbtn{width:56px;height:56px;border-radius:50%;background:var(--olive);border:none;display:grid;place-items:center;flex:none;cursor:pointer}
-.pbtn:focus-visible{outline:none;box-shadow:0 0 0 3px #F9F9F8,0 0 0 5px var(--olive)}
-.pbtn b{width:0;height:0;border-left:14px solid #F9F9F8;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
-.pbtn.on b{width:14px;height:16px;border:none;margin:0;background:linear-gradient(90deg,#F9F9F8 0 5px,transparent 5px 9px,#F9F9F8 9px 14px)}
-.ptrack{flex:1;display:flex;flex-direction:column;gap:6px}
-.ptrack span{font-size:14px;color:var(--muted)}
-.pbar{position:relative;height:10px;border-radius:5px;background:rgba(146,150,57,.35);cursor:pointer}
-.pbar::before{content:"";position:absolute;left:0;right:0;top:-17px;bottom:-17px}
-.pbar i{border-radius:5px}
-.pbar i{display:block;height:100%;width:0;background:var(--olive)}
-.ptime{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
-.feat li{font-size:15px}
-.feat strong{font-weight:600}
-.photo{width:100%;max-width:620px;border-radius:10px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.35)}
-.photo img{display:block;width:100%;height:auto}
-.pricecard{background:#F1F0E8;border-radius:10px;padding:24px 22px;display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
-.pricecard .price{font-size:28px}
-details{border-top:1px solid rgba(108,111,36,.25);padding:14px 0}
-details:last-of-type{border-bottom:1px solid rgba(108,111,36,.25)}
-summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--olive);font-size:20px;line-height:1}
-details[open] summary::after{content:"–"}
-details p{margin-top:8px!important;color:var(--ink)}
-.center{text-align:center}
-.safety{font-size:13px;color:var(--muted);line-height:1.6;text-align:center}
-.safety a{color:var(--olive)}
-.draft{color:var(--cream);font-size:13px;opacity:.85;text-align:center;max-width:520px}
+.iph{position:relative;width:270px;aspect-ratio:9/19.5;background:#1c171b;border-radius:44px;padding:9px;box-shadow:0 40px 70px -35px rgba(59,38,57,.75),inset 0 0 0 1.5px #4a4148}
+.iph::before{content:"";position:absolute;left:-3px;top:110px;width:3px;height:56px;border-radius:2px;background:#2b2529;box-shadow:0 70px 0 #2b2529}
+.iph::after{content:"";position:absolute;right:-3px;top:150px;width:3px;height:80px;border-radius:2px;background:#2b2529}
+.iph .scr{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#F9F9F8}
+.iph .scr img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.iph.sm{width:228px;margin:0 auto}
+.smp>div:first-child{justify-self:center}
+.ovp{position:absolute;left:50%;top:74%;width:21%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;border-radius:24%;background:transparent;cursor:pointer;z-index:3}
+.ovp:hover{box-shadow:0 0 0 3px rgba(193,211,57,.55)}
+.ovp:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.ovp.on{background:var(--lime)}
+.ovp.on::after{content:"";position:absolute;left:50%;top:50%;width:30%;height:34%;transform:translate(-50%,-50%);background:linear-gradient(90deg,var(--plum) 0 35%,transparent 35% 65%,var(--plum) 65%)}
+.iph .phone{width:auto;height:calc(100% - 10px);display:flex;flex-direction:column;border:0;border-radius:0;box-shadow:none;margin:0;padding:22px 16px 26px;background:transparent}
+.iph .phone h4{margin:18px 0 16px}
+.iph .phone .opt{margin-bottom:12px;padding:14px 12px}
+.iph .phone .play-big{margin-top:auto}
+.iph .phone .ph-top{font-size:10px}
+.iph .phone h4{font-size:17px}
+.iph .phone .opt{font-size:13px}
+.iph .phone .play-big{font-size:12px;padding:11px}
+.iph .scr.sb{padding-top:30px}
+.iph .sbar{position:absolute;top:0;left:0;right:0;height:30px;display:flex;justify-content:space-between;align-items:center;padding:4px 26px 0;font-size:11px;font-weight:600;color:var(--plum);z-index:1}
+.iph .isl{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:78px;height:22px;border-radius:12px;background:#0d0a0c;z-index:2}
+.iph-cap{font-size:13px;color:var(--muted);text-align:center;margin-top:12px}
+.smp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:48px;align-items:center;background:var(--lime-soft);border-radius:36px;padding:48px}
+.pp{width:260px;background:#F9F9F8;border:10px solid var(--plum);border-radius:42px;padding:26px 18px 22px;box-shadow:0 40px 70px -40px rgba(59,38,57,.7)}
+.pp .t1{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--olive-d);font-weight:600}
+.pp h4{font-weight:600;color:var(--plum);font-size:19px;margin:6px 0 2px}
+.pp .t2{font-size:12.5px;color:var(--muted);margin-bottom:14px}
+.pp .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.pp .chips span{font-size:11.5px;border:1px solid var(--line);border-radius:99px;padding:5px 9px;background:#fff}
+.pp .chips span.on{background:var(--lime-soft);border-color:var(--lime);color:var(--plum);font-weight:500}
+.bar{height:5px;border-radius:5px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--lime)}
+.pp .times{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin:6px 0 16px}
+.pbtn{width:64px;height:64px;border-radius:50%;border:0;background:var(--plum);cursor:pointer;display:grid;place-items:center;margin:0 auto}
+.pbtn::after{content:"";border-left:20px solid var(--lime);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.pbtn.on::after{border:0;margin:0;width:20px;height:22px;background:linear-gradient(90deg,var(--lime) 0 35%,transparent 35% 65%,var(--lime) 65%)}
+.smp h2{font-size:clamp(24px,2.8vw,34px);margin-bottom:12px}
+.smp p{font-size:16.5px;max-width:620px}
+.lbtn{display:inline-flex;align-items:center;gap:12px;margin-top:22px;background:var(--plum);color:#fff;border:0;border-radius:999px;padding:14px 26px 14px 18px;font:inherit;font-weight:600;font-size:16px;cursor:pointer;min-height:48px}
+.lbtn .ic{width:30px;height:30px;border-radius:50%;background:var(--lime);display:grid;place-items:center}
+.lbtn .ic::after{content:"";border-left:10px solid var(--plum);border-top:6px solid transparent;border-bottom:6px solid transparent;margin-left:3px}
+.lbtn.on .ic::after{border:0;margin:0;width:10px;height:11px;background:linear-gradient(90deg,var(--plum) 0 35%,transparent 35% 65%,var(--plum) 65%)}
+.lbtn:focus-visible,.pbtn:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.smp .snote{font-size:13px;color:var(--muted);margin-top:14px}
+@media (max-width:760px){.smp{grid-template-columns:1fr;padding:32px 22px;gap:28px}.pp{margin:0 auto}}
 </style>
+<section class="sec sample-sec"><div class="wrap">
+  <div class="smp">
+    <div><div class="iph sm"><div class="isl"></div><div class="scr"><button class="ovp" id="ovp" type="button" aria-label="Play the sample"></button><img src="assets/app-player.jpg" alt="The player screen of the listening app: Natural Sleep Reset with calm music selected"></div></div><p class="iph-cap">The player in your app</p></div>
+    <div>
+      <span class="eyebrow">Hear how it feels</span>
+      <h2>A short, quiet taste of Natural Sleep Reset</h2>
+      <p>At the end of a long staircase into deep relaxation, a door appears in front of you: a door of opportunities. Put on your headphones and listen to what happens when you open it.</p>
+      <div class="player"><button class="pbtn" id="lbtn" type="button" aria-label="Play the sample from Natural Sleep Reset"><b></b></button><div class="ptrack"><span>Sample from Natural Sleep Reset · 1 min 34</span><div class="pbar2" id="pbar2"><i></i></div></div><span class="ptime" id="ptime">1:34</span></div>
+      <p class="snote">On the left: the player you'll use in your listening app. Please listen only when you can fully relax, never while driving.</p>
+      <audio id="sample" src="assets/sample-door.mp3" preload="metadata"></audio>
+      <div style="margin-top:26px;max-width:620px;text-align:center"><a class="btn btn-plum btn-big" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06?client_reference_id=kern">Start tonight · €27</a><p class="snote" style="margin-top:10px;max-width:none">30-day refund if your evenings don't feel calmer</p></div>
+    </div>
+  </div>
+</div></section>
 
-<section class="panel">
-<p class="lead">For the evenings your body lies still and your mind keeps working: what's really happening, and how hypnosis helps you let go.</p>
-<h2>If that's you, keep reading</h2>
-<p>You know the moment. The lights are off, your body sinks into the mattress, and for about four seconds it feels wonderful.</p>
-<p>Then, just as you start to drift, your mind switches the light back on and begins to replay your whole day: the thing you said at lunch, the thing you forgot to do, and a small preview of tomorrow, in case you'd like to worry about it early.</p>
-<p>I'd like to explain why that happens, and what helped me, because I've been on both sides of it.</p>
-</section>
+<!-- WHY EASIER -->
+<section class="sec"><div class="wrap">
+  <h2 class="bar-title">Why this is easier than anything you've tried</h2>
+  <div class="easy">
+    <div><div class="iph" style="margin:0 auto"><div class="isl"></div><div class="scr sb"><div class="sbar"><span>21:47</span><span>●●● ▮</span></div><div class="phone" aria-hidden="true">
+      <div class="ph-top">Night 3 of 21</div>
+      <div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+      <h4>Which evening is it tonight?</h4>
+      <div class="opt sel">The day keeps replaying</div>
+      <div class="opt">My thoughts race ahead</div>
+      <div class="opt">My body won't switch off</div>
+      <div class="play-big">▶ Start tonight</div>
+    </div></div></div></div>
+    <ul class="feats">
+      <li><b>No searching for the right file at midnight</b>Open your app, tap your evening, press play.</li>
+      <li><b>Three ways to listen</b>My voice alone, with calm music, or with singing bowls.</li>
+      <li><b>Nothing wakes you</b>The screen dims by itself, and when my voice ends, the music stays a little longer and slowly fades.</li>
+      <li><b>Works offline</b>In airplane mode, at home or in a hotel bed.</li>
+      <li><b>21 nights, gently tracked</b>The subconscious mind learns through gentle repetition, which is why many hypnotherapists recommend listening for 14 to 21 nights. The app ticks off each night for you, quietly, even if you fall asleep halfway.</li>
+    </ul>
+  </div>
+</div></section>
 
-<section class="panel">
-<h2>I'll be honest with you</h2>
-<p>For years, I've guided people through stress, overthinking and the pressures of demanding lives, and sleep came up in almost every session. I understood it well, and I'd always been a deep sleeper myself.</p>
-<p>Then last year I began waking at 3 a.m., night after night, and found myself on the other side of my own work: a woman who knew every relaxation technique by heart, lying in the dark, trying them one by one.</p>
-<p class="quote">Knowing how to relax and actually being able to relax are two very different things.</p>
-<p>Those nights showed me something I now recognise in almost everyone who struggles with sleep. Sleep isn't something we do. It's something the subconscious mind does for us, the same part of you that keeps your heart beating and your breath flowing all night long. The difficulty begins when the conscious mind won't hand over the night shift.</p>
-<p>It keeps going over the day and preparing for tomorrow, with the very best intentions, and the harder you try to sleep, the more awake it stays.</p>
-<p>This is where hypnosis works so beautifully. It speaks directly to the part of you that already knows how to sleep, in the language it understands best: images, feelings and gentle repetition.</p>
-<div class="cred"><img class="me" src="velka.jpg" width="140" height="140" alt="Velka Olgers"><b>Velka Olgers</b>Transformational Life Coach &amp; Hypnotherapist · IAPCP-certified and accredited hypnotherapy practitioner · EMCC Global accredited coach · NLP Specialist, certified in Classic and New Code</div>
-</section>
+<!-- MORE THAN ONE NIGHT -->
+<section class="sec cream"><div class="wrap">
+  <div class="band-photo"><img src="assets/sleep-peaceful-rest.webp" alt="A woman sleeping deeply and peacefully in her bed" width="1774" height="887" loading="lazy" style="object-position:50% 45%"></div>
+  <div class="outcome">
+    <div>
+      <span class="eyebrow">What may change</span>
+      <h2>It's about more than one good night.</h2>
+    </div>
+    <ul class="more-list">
+      <li>If your evenings have started to feel uncertain, and you lie down wondering what kind of night it will be, a restless one, a broken one, or finally a calm one, these three recordings make bedtime something you can look forward to again.</li>
+      <li>If you wake at 3 a.m. and lie there calculating how many hours are left, there's a recording made for exactly that moment.</li>
+      <li>If you've stopped believing you're "a good sleeper", imagine three weeks from now: you go to bed, settle in calmly, let go, and drift off, the way your body always knew how. That's what 21 nights of gentle repetition are for.</li>
+    </ul>
+  </div>
+</div></section>
 
-<section class="panel">
-<h2>Hypnosis that meets you in the evening you're actually having</h2>
-<div class="chips"><span>"The day keeps replaying"</span><span>"My thoughts race ahead"</span><span>"My body won't switch off"</span></div>
-<p class="center"><strong>Three guided hypnosis recordings, each created for a different kind of evening.</strong></p>
-<p>I brought together everything I know as a hypnotherapist, coach and NLP specialist, what I've learned from the people I guide, and what I discovered in my own sleepless nights. The result is three recordings made for capable, busy minds: for the women who hold everything together during the day and find that their mind keeps working long after the lights go out. A mind replaying the day needs something different from a mind racing ahead, or from a body that simply won't let go, so each recording is designed for one of those evenings.</p>
-</section>
+<!-- OFFER -->
+<section class="sec" id="offer"><div class="wrap offer">
+  <div class="txt">
+    <span class="eyebrow">What to do next</span>
+    <h2 style="margin-bottom:24px">You can start tonight.</h2>
+    <p>Tap the button, and within a few minutes your listening app is ready, with all three recordings and the bonus.</p>
+    <p>And behind these recordings is a real hypnotherapist, and the door to a personalised one-to-one session is always open. Every bundle includes a <b style="font-weight:600;color:var(--plum)">€20 thank-you towards it</b>, shaped around your own nights and needs.</p>
+    <p class="strong">If you've been waiting for a sign to do something kind for your nights, this could be it.</p>
+  </div>
+  <div class="pcard">
+    <h3>From Racing Mind to Deep Sleep</h3>
+    <div class="price"><span class="now">€27</span></div>
+    <p class="reg">Launch price until Thursday 15 January · €49 after</p>
+    <p class="anchor">A personal one-to-one session with me is €120. This is less than a quarter of that, and it's there for you every night.</p>
+    <ul>
+      <li>Mental Reset · Natural Sleep Reset · Deep Rest</li>
+      <li>Bonus: Back to sleep at 3 a.m.</li>
+      <li>Your own listening app, with the 21-night tracker</li>
+      <li>Voice only, calm music or singing bowls</li>
+      <li>Start Here: how to get the most from your nights</li>
+      <li>A €20 thank-you towards a personalised one-to-one session, valid for 30 days</li>
+    </ul>
+    <a class="btn btn-plum btn-big" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06?client_reference_id=kern">Start tonight · €27</a>
+    <p class="under"><b>One-time payment, no subscription · Yours to keep: listen whenever you like</b><br>Sign in with your email · Listen in bed · Adults only, never while driving</p>
+    <p class="promise">Your nights, risk-free: if after 21 nights your evenings don't feel calmer, simply let us know within 30 days and you'll receive a full refund.</p>
+    <p class="gift">Buying it as a gift? Add their first name at checkout, and you'll receive a gift email to give whenever you like.</p>
+  </div>
+</div></section>
 
-<section class="panel">
-<div class="eyebrow">What's inside</div>
-<h2>Choose by the evening you're having</h2>
-<div class="sess"><div class="k">HYPNOSIS 01 · "THE DAY KEEPS REPLAYING" · ABOUT 13 MINUTES</div><h3>Mental Reset</h3><p>A guided hypnosis that gently loosens the day's hold on you and lets your mind come home to rest. In a comfortable trance, you see the day from a calm distance, as a wise observer would, and then experience from the inside the version of you who has already let it go. Before the recording ends, that calm is given a quiet, personal signal your body can return to, so the shift comes more easily with every night you listen.</p></div>
-<div class="sess"><div class="k">HYPNOSIS 02 · "MY THOUGHTS RACE AHEAD" · ABOUT 15 MINUTES</div><h3>Natural Sleep Reset</h3><p>A deep sleep hypnosis that reconnects you with something your body has known since the day you were born: how to fall asleep, all by itself. Layer by layer, you drift into deep relaxation, to the calm inner place where sleep begins, all by itself, and your natural rhythm is gently restored. Tomorrow can wait until tomorrow.</p></div>
-<div class="sess"><div class="k">HYPNOSIS 03 · "MY BODY WON'T SWITCH OFF" · ABOUT 20 MINUTES</div><h3>Deep Rest</h3><p>When your body still carries the tension of the day, long after your mind has let go, this one meets you there. A slow, deeply relaxing trance guides every part of your body into rest, one by one, until stillness feels completely natural. Along the way, two simple words become a sleep signal your subconscious learns to recognise, so each night the letting go begins a little sooner.</p></div>
-<div class="sess bonus"><div class="k">BONUS · BACK TO SLEEP, GENTLY AND EFFORTLESSLY</div><h3>Back to sleep at 3 a.m.</h3><p>For the moments when you wake in the middle of the night and your mind would like to start planning the day already. You stay just as you are, eyes closed, in the warmth of your bed, while my voice guides you gently and effortlessly back into deep sleep.</p></div>
-<a class="btn" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06">Start tonight · €27</a>
-<p class="small" style="text-align:center">Buying it as a gift? Add their first name at checkout · 30-day refund if your evenings don't feel calmer</p>
-</section>
+<!-- FAQ -->
+<section class="sec cream"><div class="wrap">
+  <h2 class="bar-title">Questions</h2>
+  <div class="faq-mini">
+    <details open><summary>I've tried meditation apps. Why would this be different?</summary><p>Most apps offer general relaxation. Each recording here was designed for one specific kind of evening, using hypnosis and the approach I use when I guide clients one to one. You choose by how your evening feels, not by guessing.</p></details>
+    <details><summary>Is hypnosis safe? Will I lose control?</summary><p>It feels like deep, pleasant relaxation. You stay aware and in control the whole time, and you can open your eyes whenever you like.</p></details>
+    <details><summary>What if I fall asleep before the end?</summary><p>Wonderful, that's rather the point. Your subconscious keeps listening, and the app still counts the night.</p></details>
+    <details><summary>How do I listen?</summary><p>Right after payment, you get an email to sign in. Use your phone or computer, with headphones or a soft speaker.</p></details>
+    <details><summary>Is this a medical treatment?</summary><p>No. It supports relaxation and healthy sleep habits. Please never change or stop medication without your doctor.</p></details>
+    <details><summary>What if it isn't for me?</summary><p>Then your nights are risk-free. If after 21 nights your evenings don't feel calmer, simply let us know within 30 days and you'll receive a full refund.</p></details>
+    <details><summary>What if my life is too busy for this right now?</summary><p>That's exactly who these recordings were made for. You don't add anything to your day: you listen in bed, at the moment you'd otherwise lie awake.</p></details>
+  </div>
+</div></section>
 
-<section class="panel">
-<h2>Hear how it feels</h2>
-<p class="lead" style="font-size:21px">A short, quiet taste of Natural Sleep Reset</p>
-<p>At the end of a long staircase into deep relaxation, a door appears in front of you: a door of opportunities. Put on your headphones and listen to what happens when you open it.</p>
-<div class="player"><button class="pbtn" type="button" aria-label="Play the sample from Natural Sleep Reset"><b></b></button><div class="ptrack"><span>Sample from Natural Sleep Reset</span><div class="pbar"><i></i></div></div><span class="ptime">0:00</span><audio id="sample" src="sample.mp3" preload="metadata"></audio></div>
-<p class="safety">Please listen only when you can fully relax, never while driving.</p>
-<a class="btn" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06">Start tonight · €27</a>
-<p class="small" style="text-align:center">Buying it as a gift? Add their first name at checkout · 30-day refund if your evenings don't feel calmer</p>
-</section>
-
-<section class="panel">
-<h2>Why this is easier than anything you've tried</h2>
-<ul class="feat">
-<li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><strong>No searching for the right file at midnight.</strong> Open your app, tap your evening, press play.</span></li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><strong>Three ways to listen.</strong> My voice alone, with calm music, or with singing bowls.</span></li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><strong>Nothing wakes you.</strong> The screen dims by itself, and when my voice ends, the music stays a little longer and slowly fades.</span></li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><strong>Works offline.</strong> In airplane mode, at home or in a hotel bed.</span></li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><strong>21 nights, gently tracked.</strong> The subconscious mind learns through gentle repetition, which is why many hypnotherapists recommend listening for 14 to 21 nights. The app ticks off each night for you, quietly, even if you fall asleep halfway.</span></li>
-</ul>
-</section>
-
-<figure class="photo" style="margin:0"><img src="bedroom.jpg" width="1800" height="1200" loading="lazy" alt="The listening app on a phone, resting on a cream knitted throw on a green velvet bed beside earbuds, with a candle, a gold bauble and a pine cone on the night stand"></figure>
-
-<section class="panel">
-<div class="eyebrow">What may change</div>
-<h2>It's about more than one good night.</h2>
-<p>If your evenings have started to feel uncertain, and you lie down wondering what kind of night it will be, a restless one, a broken one, or finally a calm one, these three recordings make bedtime something you can look forward to again.</p>
-<p>If you wake at 3 a.m. and lie there calculating how many hours are left, there's a recording made for exactly that moment.</p>
-<p>If you've stopped believing you're "a good sleeper", imagine three weeks from now: you go to bed, settle in calmly, let go, and drift off, the way your body always knew how. That's what 21 nights of gentle repetition are for.</p>
-</section>
-
-<section class="panel">
-<div class="eyebrow">What to do next</div>
-<h2>You can start tonight.</h2>
-<p>Tap the button, and within a few minutes your listening app is ready, with all three recordings and the bonus.</p>
-<p>And behind these recordings is a real hypnotherapist, and the door to a personalised one-to-one session is always open. Every bundle includes a €20 thank-you towards it, shaped around your own nights and needs.</p>
-<p class="lead" style="font-size:22px">If you've been waiting for a sign to do something kind for your nights, this could be it.</p>
-<div class="pricecard">
-<h2 style="font-size:21px">From Racing Mind to Deep Sleep</h2>
-<div class="price">€27</div>
-<div class="date" style="margin-top:-6px">Launch price until Thursday 15 January · €49 after</div>
-<p class="small">A personal one-to-one session with me is €120. This is less than a quarter of that, and it's there for you every night.</p>
-<ul>
-<li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span>Mental Reset · Natural Sleep Reset · Deep Rest</span></li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span>Bonus: Back to sleep at 3 a.m.</span></li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span>Your own listening app, with the 21-night tracker</span></li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span>Voice only, calm music or singing bowls</span></li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span>Start Here: how to get the most from your nights</span></li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span>A €20 thank-you towards a personalised one-to-one session, valid for 30 days</span></li>
-</ul>
-<a class="btn" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06">Start tonight · €27</a>
-<p class="small">One-time payment, no subscription · Yours to keep: listen whenever you like</p>
-<p class="small">Sign in with your email · Listen in bed · Adults only, never while driving</p>
-</div>
-<p class="center">Your nights, risk-free: if after 21 nights your evenings don't feel calmer, simply let us know within 30 days and you'll receive a full refund.</p>
-<p class="lead" style="font-size:21px">Buying it as a gift? Add their first name at checkout, and you'll receive a gift email to give whenever you like.</p>
-</section>
-
-<section class="panel">
-<h2>Questions</h2>
-<div>
-<details><summary>I've tried meditation apps. Why would this be different?</summary><p>Most apps offer general relaxation. Each recording here was designed for one specific kind of evening, using hypnosis and the approach I use when I guide clients one to one. You choose by how your evening feels, not by guessing.</p></details>
-<details><summary>Is hypnosis safe? Will I lose control?</summary><p>It feels like deep, pleasant relaxation. You stay aware and in control the whole time, and you can open your eyes whenever you like.</p></details>
-<details><summary>What if I fall asleep before the end?</summary><p>Wonderful, that's rather the point. Your subconscious keeps listening, and the app still counts the night.</p></details>
-<details><summary>How do I listen?</summary><p>Right after payment, you get an email to sign in. Use your phone or computer, with headphones or a soft speaker.</p></details>
-<details><summary>Is this a medical treatment?</summary><p>No. It supports relaxation and healthy sleep habits. Please never change or stop medication without your doctor.</p></details>
-<details><summary>What if it isn't for me?</summary><p>Then your nights are risk-free. If after 21 nights your evenings don't feel calmer, simply let us know within 30 days and you'll receive a full refund.</p></details>
-<details><summary>Should I wait until after the holidays?</summary><p>The holidays are often when the mind finally gets space to replay the whole year. Starting now means your 21 nights carry you gently into January.</p></details>
-</div>
-</section>
-
-<section class="panel">
-<p class="lead">Imagine an evening a few weeks from now. You put the phone down, tap your evening, and somewhere in the middle of my voice you simply stop following along.</p>
-<a class="btn" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06">Start tonight · €27</a>
-<p class="safety">For adults 18+. Please never listen while driving or doing anything that needs your attention. These recordings are a complementary approach and are not medical or psychological treatment, and every person's experience is different. Please never change or stop medication without your doctor.</p>
-<p class="safety"><a href="/terms">Terms &amp; Cancellation</a> · <a href="/privacy">Privacy Policy</a> · © MyLife.Coach - All rights reserved. KvK nr: 89343131</p>
-</section>
+<!-- CLOSING -->
+<section class="sec"><div class="wrap">
+  <div class="cta-band">
+    <p class="imagine">Imagine an evening a few weeks from now. You put the phone down, tap your evening, and somewhere in the middle of my voice you simply stop following along.</p>
+    <a class="btn btn-plum btn-big" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06?client_reference_id=kern">Start tonight · €27</a>
+    <p class="note">For adults 18+. Please never listen while driving or doing anything that needs your attention. These recordings are a complementary approach and are not medical or psychological treatment, and every person's experience is different. Please never change or stop medication without your doctor.</p>
+  </div>
+</div></section>
 </main>
 
+<footer><div class="wrap">
+  <span><a href="https://mylife.coach/terms">Terms &amp; Cancellation</a><a href="https://mylife.coach/privacy">Privacy Policy</a></span>
+  <span>© MyLife.Coach - All rights reserved. KvK nr: 89343131</span>
+</div></footer>
+
+<div class="buybar">
+  <div class="p"><small>Until 15 January</small><b>€27</b></div>
+  <a class="btn btn-lime" href="https://buy.stripe.com/dRm7sL6ft5eOcKtchncQU06?client_reference_id=kern">Start tonight</a>
+</div>
+
 <script>
-{
-const ticks=['Three guided hypnosis recordings, one for each kind of evening: Mental Reset · Natural Sleep Reset · Deep Rest','Bonus: Back to sleep at 3 a.m.','Your own listening app, with the 21-night tracker','Voice only, calm music or singing bowls','A €20 thank-you towards a personalised one-to-one session, valid for 30 days'];
-const chk='<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6c6f24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';
-document.getElementById('ticks').innerHTML=ticks.map(t=>'<li>'+chk+'<span>'+t+'</span></li>').join('');
-
-const cv=document.getElementById('snow'),cx=cv.getContext('2d');
-const still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-let W,H,flakes=[];
-function size(){const d=window.devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
- const n=Math.round(Math.min(90,W*H/14000));flakes=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*2.2,s:.15+Math.random()*.35,w:Math.random()*6.28,o:.25+Math.random()*.45}));}
-function draw(){cx.clearRect(0,0,W,H);for(const f of flakes){f.y+=f.s;f.w+=.006;f.x+=Math.sin(f.w)*.25;if(f.y>H+4){f.y=-4;f.x=Math.random()*W}
- cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.283);cx.fillStyle='rgba(249,249,248,'+f.o+')';cx.fill();}
- if(!still)requestAnimationFrame(draw);}
-size();addEventListener('resize',size);if(!still)draw();
-}
-
-{const a=document.getElementById('sample'),b=document.querySelector('.pbtn'),f=document.querySelector('.pbar i'),t=document.querySelector('.ptime'),bar=document.querySelector('.pbar');
-const fm=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+{const a=document.getElementById('sample'),b=document.getElementById('lbtn'),o=document.getElementById('ovp'),bar=document.getElementById('pbar2'),f=bar.querySelector('i'),t=document.getElementById('ptime');
+const fm=x=>{x=Math.max(0,Math.floor(x||0));return Math.floor(x/60)+':'+String(x%60).padStart(2,'0')};
+const tog=()=>{if(a.paused){a.play().catch(()=>{})}else{a.pause()}};
+b.addEventListener('click',tog);if(o)o.addEventListener('click',tog);
 a.addEventListener('loadedmetadata',()=>{t.textContent=fm(a.duration)});
-b.addEventListener('click',()=>{if(a.paused){a.play()}else{a.pause()}});
-a.addEventListener('play',()=>{b.classList.add('on');b.setAttribute('aria-label','Pause the sample')});
-a.addEventListener('pause',()=>{b.classList.remove('on');b.setAttribute('aria-label','Play the sample from Natural Sleep Reset')});
+a.addEventListener('play',()=>{b.classList.add('on');if(o)o.classList.add('on')});
+a.addEventListener('pause',()=>{b.classList.remove('on');if(o)o.classList.remove('on')});
 a.addEventListener('timeupdate',()=>{f.style.width=(a.currentTime/(a.duration||1)*100)+'%';t.textContent=fm(a.currentTime)});
 a.addEventListener('ended',()=>{f.style.width='0';t.textContent=fm(a.duration)});
-bar.addEventListener('click',e=>{const r=bar.getBoundingClientRect();if(a.duration)a.currentTime=(e.clientX-r.left)/r.width*a.duration});}
+bar.addEventListener('click',e=>{const r=bar.getBoundingClientRect();if(a.duration)a.currentTime=(e.clientX-r.left)/r.width*a.duration});
+}
+(function(){var w=document.getElementById('wave');if(!w)return;
+var h=[6,12,18,10,22,14,8,16,24,12,6,14,20,10,16,8,12,6,10,4,8,4,6,3];
+h.forEach(function(x){var i=document.createElement('i');i.style.height=x+'px';w.appendChild(i);});})();
 </script>
-
-<style>
-@media (max-width:600px){
-main{padding-top:18px;gap:14px}
-.gift-line{font-size:21px;margin-top:-6px}
-.pic{aspect-ratio:1/1;background-position:center 58%}
-.in{padding:2px 22px 28px;gap:12px}
-.tag{font-size:23px;line-height:1.25}
-}
-@media (min-width:900px){
-main{padding-top:28px}
-.card{max-width:940px;display:grid;grid-template-columns:1fr 1fr;text-align:center}
-.pic{aspect-ratio:auto;min-height:100%}
-.pic::after{background:linear-gradient(90deg,rgba(249,249,248,0) 86%,rgba(249,249,248,.95) 100%)}
-.in{padding:34px 34px 32px;justify-content:center}
-}
-</style>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7c4d143ec5714d53b5f06c915db2ebb1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
