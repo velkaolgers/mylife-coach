@@ -40,7 +40,7 @@
         'Like a path through the grass, the way to sleep becomes easier the more often you walk it.',
         'You were born knowing how to sleep deeply and naturally, and each evening you listen invites that back, step by step.',
         'One week of quiet evenings, and you may already be outgrowing the old habit of carrying the day into bed.',
-        'The real change often shows itself in small things first: a softer evening, a quicker drift, a calmer morning.',
+        'The real change often shows itself in small things first: a calmer evening, a quicker drift, a calmer morning.',
         'You are teaching your body a rhythm it has always known, one gentle evening at a time.',
         'You have given yourself ten evenings of rest, and that kind of care often shows in calmer evenings and easier mornings.',
         'Like water slowly shaping a stone, the gentle repetition does its work for your sleep while you simply listen.',
