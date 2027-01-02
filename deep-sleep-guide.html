@@ -151,13 +151,15 @@ footer a{text-decoration:none;margin-right:18px}
       <h1>The Deep Sleep Method</h1>
       <p class="sub"><span>7 steps to guide your mind</span> from racing to rest</p>
       <p class="lead"><span class="new">For the nights your body is tired and your mind keeps going.</span> A body-centred technique for quieting a racing mind and allowing natural sleep to arrive, <span class="new">one you can use right there, in your own bed.</span></p>
-      <form class="form brevo-form" method="POST" target="brevo-sink" action="https://7710f5f8.sibforms.com/serve/MUIFAE4OZYPvdtBC_M1Hb39_8Hlm5OshM92PbpGS6Em3i0toHnEYLIbvqDVRBRYBMkKrHa3KA46_ysBGYrSFTiOqRafoyptReVDb7kaFaqKdgPKyLKIJsWWw6av_zH76W2SJM25hZjH28_oyeLKxcGahzUJXCvbC-X7j8RocQonhph2tbzQ131lXY-TbGwK8wISaes8loA2f8Q_Dbw==" data-thanks="/deep-sleep-guide-thanks">
+      <form class="form brevo-form" method="POST" action="https://7710f5f8.sibforms.com/serve/MUIFAE4OZYPvdtBC_M1Hb39_8Hlm5OshM92PbpGS6Em3i0toHnEYLIbvqDVRBRYBMkKrHa3KA46_ysBGYrSFTiOqRafoyptReVDb7kaFaqKdgPKyLKIJsWWw6av_zH76W2SJM25hZjH28_oyeLKxcGahzUJXCvbC-X7j8RocQonhph2tbzQ131lXY-TbGwK8wISaes8loA2f8Q_Dbw==" data-thanks="/deep-sleep-guide-thanks">
         <label for="fn">First name</label><input id="fn" name="FIRSTNAME" autocomplete="given-name" required>
         <label for="em">Email address</label><input id="em" name="EMAIL" type="email" autocomplete="email" required>
         <input type="hidden" name="OPT_IN" value="1">
         <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="locale" value="en">
+        <div class="ts" style="min-height:65px;margin:4px 0 12px"></div>
         <button type="submit"><span class="new" style="text-decoration-color:var(--lime)">Send me the free guide</span></button>
+        <p class="fine ts-msg" role="status" aria-live="polite"></p>
         <p class="fine"><span class="new">By signing up, you'll receive the free guide and my emails. You can unsubscribe at any time.</span> <a href="/privacy">Privacy policy</a></p>
       </form>
     </div>
@@ -206,13 +208,15 @@ footer a{text-decoration:none;margin-right:18px}
 <section class="sec cream cta"><div class="wrap">
   <p class="quote">"The body heals with play, the mind heals with laughter, and the spirit heals with sleep."</p>
   <p class="who">From The Deep Sleep Method</p>
-  <form class="form brevo-form" method="POST" target="brevo-sink" action="https://7710f5f8.sibforms.com/serve/MUIFAE4OZYPvdtBC_M1Hb39_8Hlm5OshM92PbpGS6Em3i0toHnEYLIbvqDVRBRYBMkKrHa3KA46_ysBGYrSFTiOqRafoyptReVDb7kaFaqKdgPKyLKIJsWWw6av_zH76W2SJM25hZjH28_oyeLKxcGahzUJXCvbC-X7j8RocQonhph2tbzQ131lXY-TbGwK8wISaes8loA2f8Q_Dbw==" data-thanks="/deep-sleep-guide-thanks">
+  <form class="form brevo-form" method="POST" action="https://7710f5f8.sibforms.com/serve/MUIFAE4OZYPvdtBC_M1Hb39_8Hlm5OshM92PbpGS6Em3i0toHnEYLIbvqDVRBRYBMkKrHa3KA46_ysBGYrSFTiOqRafoyptReVDb7kaFaqKdgPKyLKIJsWWw6av_zH76W2SJM25hZjH28_oyeLKxcGahzUJXCvbC-X7j8RocQonhph2tbzQ131lXY-TbGwK8wISaes8loA2f8Q_Dbw==" data-thanks="/deep-sleep-guide-thanks">
         <label for="fn2">First name</label><input id="fn2" name="FIRSTNAME" autocomplete="given-name" required>
         <label for="em2">Email address</label><input id="em2" name="EMAIL" type="email" autocomplete="email" required>
         <input type="hidden" name="OPT_IN" value="1">
         <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="locale" value="en">
+        <div class="ts" style="min-height:65px;margin:4px 0 12px"></div>
         <button type="submit"><span class="new" style="text-decoration-color:var(--lime)">Send me the free guide</span></button>
+        <p class="fine ts-msg" role="status" aria-live="polite"></p>
         <p class="fine"><span class="new">By signing up, you'll receive the free guide and my emails. You can unsubscribe at any time.</span> <a href="/privacy">Privacy policy</a></p>
       </form>
   <p class="note">* Hypnotherapy is a complementary approach and is not a substitute for medical or psychological care. Results vary from person to person.</p>
@@ -222,21 +226,43 @@ footer a{text-decoration:none;margin-right:18px}
   <span><a href="/terms">Terms &amp; Cancellation</a><a href="/privacy">Privacy Policy</a></span>
   <span>© MyLife.Coach - All rights reserved. KvK nr: 89343131</span>
 </div></footer>
-<iframe name="brevo-sink" title="" hidden style="display:none"></iframe>
 <script>
-/* Standard form submission into a hidden frame (as Brevo's own "Simple HTML" form does),
-   then our own "check your inbox" page opens. */
+/* Sign-up with a robot check (Cloudflare Turnstile). Brevo answers yes or no;
+   the "check your inbox" page opens only after a real yes. */
+var TS_KEY='0x4AAAAAAHOWMiEo6PLunM3i';
+function tsReady(){
+  document.querySelectorAll('.brevo-form').forEach(function(f){
+    f.tsId=turnstile.render(f.querySelector('.ts'),{sitekey:TS_KEY,theme:'light',size:'flexible',
+      callback:function(t){f.tsToken=t;if(f.tsWaiting){f.tsWaiting=false;f.requestSubmit();}},
+      'expired-callback':function(){f.tsToken='';},
+      'error-callback':function(){f.tsToken='';if(f.tsWaiting){f.tsWaiting=false;tsSay(f,'The robot check did not load. Please refresh the page and try again.');}}});
+  });
+}
+function tsSay(f,m){f.querySelector('.ts-msg').textContent=m;f.querySelector('button').disabled=false;}
 document.querySelectorAll('.brevo-form').forEach(function(f){
   f.addEventListener('submit',function(e){
-    if(f.getAttribute('action').charAt(0)==='#'){e.preventDefault();location.href=f.dataset.thanks;return;} /* not connected: preview only */
-    var b=f.querySelector('button'); setTimeout(function(){b.disabled=true;},0);
-    var sink=document.querySelector('iframe[name="brevo-sink"]'), done=false;
-    function go(){ if(!done){done=true;location.href=f.dataset.thanks;} }
-    sink.addEventListener('load',go,{once:true});
-    setTimeout(go,4000); /* fallback */
+    e.preventDefault();
+    var b=f.querySelector('button');
+    if(b.disabled)return;
+    if(!f.tsToken){
+      if(f.tsId===undefined){tsSay(f,'The robot check did not load. Please refresh the page and try again.');return;}
+      f.tsWaiting=true;f.querySelector('.ts-msg').textContent='One moment, please complete the robot check above.';return;
+    }
+    b.disabled=true;f.querySelector('.ts-msg').textContent='';
+    var d=new FormData(f);
+    d.set('cf-turnstile-response',f.tsToken);d.set('g-recaptcha-response',f.tsToken);
+    fetch(f.getAttribute('action')+'?isAjax=1',{method:'POST',body:d})
+      .then(function(r){return r.json();})
+      .then(function(a){
+        if(a&&a.success){location.href=f.dataset.thanks;return;}
+        f.tsToken='';turnstile.reset(f.tsId);
+        tsSay(f,a&&a.errors&&a.errors.EMAIL?'Please check your email address and try again.':'That did not go through. Please try again in a moment.');
+      })
+      .catch(function(){f.tsToken='';turnstile.reset(f.tsId);tsSay(f,'That did not go through. Please try again in a moment.');});
   });
 });
 </script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=tsReady&render=explicit" async defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7c4d143ec5714d53b5f06c915db2ebb1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
