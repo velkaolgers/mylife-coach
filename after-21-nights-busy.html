@@ -50,7 +50,7 @@ footer a{color:inherit;text-decoration:none;margin-right:18px}
     <p class="pick">Something else is still keeping my mind busy</p>
     <div class="bar"></div>
     <p class="txt">Thank you for sharing. I often notice that sleep is the first thing to settle, and once the nights are calmer, whatever was waiting underneath finally has room to be heard. So this isn't a step back; your mind has simply found enough quiet to show you what it would like to look at next.</p>
-    <p class="txt">Some things settle by listening, and some like a conversation. If you'd like to look at this one together, in a one-to-one session shaped around your own story<span id="thanks" hidden>, your EUR 20 thank-you <b style="font-weight:600" id="code"></b> is here for you until <span id="until"></span></span><span id="any">, you're welcome any time</span>.</p>
+    <p class="txt">Some things settle by listening, and some like a conversation. If you'd like to look at this one together, in a one-to-one session shaped around your own story<span id="thanks" hidden>, your EUR 20 thank-you <b style="font-weight:600" id="code"></b> is here for you<span id="by"> until <span id="until"></span></span></span><span id="any">, you're welcome any time</span>.</p>
     <a class="btn" href="/help/sleep">Look at it together</a>
   </div>
 </div></main>
@@ -61,7 +61,10 @@ footer a{color:inherit;text-decoration:none;margin-right:18px}
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7c4d143ec5714d53b5f06c915db2ebb1"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 (function(){var q=new URLSearchParams(location.search),c=(q.get('code')||'').trim(),u=(q.get('until')||'').trim();
-if(!/^REST-[A-Z0-9]{4,10}$/.test(c)||!/^\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)$/.test(u))return;
+if(!/^REST-[A-Z0-9]{4,10}$/.test(c))return;
+// Bought before 2 Jan 2027: no date known here; their codes end 16-17 Jan 2027
+if(!u){if(new Date()<new Date('2027-01-16T00:00:00')){document.getElementById('code').textContent=c;document.getElementById('by').hidden=true;document.getElementById('thanks').hidden=false;document.getElementById('any').hidden=true}return}
+if(!/^\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December)$/.test(u))return;
 var n=new Date(),y=n.getFullYear(),d=new Date(u+' '+y+' 23:59:59');if(isNaN(d))return;
 if(d-n<-182*864e5)d=new Date(u+' '+(y+1)+' 23:59:59');
 if(d<n||d-n>40*864e5)return;
